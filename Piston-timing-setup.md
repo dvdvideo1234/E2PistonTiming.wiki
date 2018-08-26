@@ -1,0 +1,11 @@
+When you want to use the internal piston functionality, the first thing you must do is attach a piston to an [entity](http://wiki.garrysmod.com/page/Category:Entity), which your pistons are roped to. You must use the piston's starting angle, which can be provided by your shaft bearing relative to the wire [GPS](http://wiki.garrysmod.com/page/Entity/GetPos). The angle format used is `0/180/-180/0` Rotate the crankshaft so that the piston your are timing goes to the position where its distance to the crankshaft is the longest. Save the angle that the E2 GPS bearing provides. Let's say the value is 45 degrees, so to attach a piston you must use a key and the starting angle above. There are two options for the piston force function. The first one is a sign function so you can call:
+```
+Shaft:setPistonSign(<key>, <angle>)
+```
+Where <key> is the key which stores the piston information it can be a string ( ![image][ref-s] ) or a number ( ![image][ref-n] ). The second argument <angle> represents the bearing amount which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point ). If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. This option calculates the `sin()` function internally so it might be slower:
+```
+Shaft:setPistonWave(<key>, <angle>)
+```
+
+[ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png
+[ref-s]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-s.png
