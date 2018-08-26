@@ -6,6 +6,7 @@ Where `<key>` is the key which stores the piston information it can be a string 
 ```
 Shaft:setPistonWave(<key>, <angle>)
 ```
+**If you use the bearing from the piston's nearest point then its rotation [becomes reversed](https://youtu.be/_J7DAFFSeQM?t=5m6s)**
 
 [ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png
 [ref-s]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-s.png
