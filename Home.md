@@ -1,2 +1,4 @@
 If you have trouble using a bunch of `IF` statements when you make a prop engine, I am your savior.
-This addon automatically controls the piston timing for you:
+This addon automatically controls the piston timing for you
+
+[![](http://img.youtube.com/vi/_J7DAFFSeQM/0.jpg)](http://www.youtube.com/watch?v=_J7DAFFSeQM "")
