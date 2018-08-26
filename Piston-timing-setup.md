@@ -2,7 +2,7 @@ When you want to use the internal piston functionality, the first thing you must
 ```
 Shaft:setPistonSign(<key>, <angle>)
 ```
-Where <key> is the key which stores the piston information it can be a string ![image][ref-s] or a number ![image][ref-n]. The second argument <angle> represents the ( value `45` in the example above ) bearing amount which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point ). If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. This option calculates the `sin()` function internally so it might be slower:
+Where `<key>` is the key which stores the piston information it can be a string ![image][ref-s] or a number ![image][ref-n]. The second argument `<angle>` represents the ( value `45` in the example above ) bearing amount which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point ). If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. This option calculates the `sin()` function internally so it might be slower:
 ```
 Shaft:setPistonWave(<key>, <angle>)
 ```
