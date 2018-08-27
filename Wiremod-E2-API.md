@@ -1,20 +1,20 @@
 |Entity.wiremod.extensions|.Out.|.Description.|
-|--------------------------------------------------------------------------------|-----|-------------|
+|--------------------|-----|-------------|
 |![image][ref-e]:allPiston(![image][ref-xxx])|![image][ref-n]|Returns the count of all piston keys|
 |![image][ref-e]:clrPiston(![image][ref-xxx])|![image][ref-e]|Clears all pistons from the `E2` chip|
 |![image][ref-e]:cntPiston(![image][ref-xxx])|![image][ref-n]|Returns the count of integer piston keys|
 |![image][ref-e]:getPiston(![image][ref-n],![image][ref-n])|![image][ref-n]|Returns piston bearing timing by an integer key|
 |![image][ref-e]:getPiston(![image][ref-s],![image][ref-n])|![image][ref-n]|Returns piston bearing timing by a string key|
-|![image][ref-e]:higPiston(![image][ref-n])|![image][ref-n]|Returns the piston highest point angle by an integer key|
-|![image][ref-e]:higPiston(![image][ref-s])|![image][ref-n]|Returns the piston highest point angle by a string key|
-|![image][ref-e]:lowPiston(![image][ref-n])|![image][ref-n]|Returns the piston lowest point angle by an integer key|
+|![image][ref-e]:higPiston(![image][ref-n])|![image][ref-n]|Returns the piston highest point angle in degrees by an integer key|
+|![image][ref-e]:higPiston(![image][ref-s])|![image][ref-n]|Returns the piston highest point angle in degrees by a string key|
+|![image][ref-e]:lowPiston(![image][ref-n])|![image][ref-n]|Returns the piston lowest point angle in degrees by an integer key|
 |![image][ref-e]:lowPiston(![image][ref-s])|![image][ref-n]|Returns the piston lowest point angle by a string key|
 |![image][ref-e]:remPiston(![image][ref-n])|![image][ref-e]|Removes the piston by an integer key|
 |![image][ref-e]:remPiston(![image][ref-s])|![image][ref-e]|Removes the piston by a string key|
-|![image][ref-e]:setPistonSign(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a sign-timed piston by an integer key and highest point angle|
-|![image][ref-e]:setPistonSign(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a sign-timed piston by a string key and highest point angle|
-|![image][ref-e]:setPistonWave(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a wave-timed piston by an integer key and highest point angle|
-|![image][ref-e]:setPistonWave(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a wave-timed piston by a string key and highest point angle|
+|![image][ref-e]:setPistonSign(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a sign-timed piston by an integer key and highest point angle in degrees|
+|![image][ref-e]:setPistonSign(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a sign-timed piston by a string key and highest point angle in degrees|
+|![image][ref-e]:setPistonWave(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a wave-timed piston by an integer key and highest point angle in degrees|
+|![image][ref-e]:setPistonWave(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a wave-timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:wavPiston(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in wave mode by an integer key|
 |![image][ref-e]:wavPiston(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in wave mode by a string key|
 
