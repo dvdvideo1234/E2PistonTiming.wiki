@@ -1,4 +1,4 @@
-|...............................Entity.wiremod.extensions..............................|.Out.|.Description.|
+|Entity.wiremod.extensions|.Out.|.Description.|
 |--------------------------------------------------------------------------------|-----|-------------|
 |![image][ref-e]:allPiston(![image][ref-xxx])|![image][ref-n]|Returns the count of all piston keys|
 |![image][ref-e]:clrPiston(![image][ref-xxx])|![image][ref-e]|Clears all pistons from the `E2` chip|
