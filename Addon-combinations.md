@@ -3,4 +3,4 @@ This list is specially prepared to guide you about what addons should you combin
 1. [Proppeller Model Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=686701650)
 2. [Prop Engine Building Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=846130209)
 
-This list is not frozen in time. New addons maybe compatible with this addon and it is just a matter of time.
+This list is not frozen in time. New addons may become compatible with this addon and it is just a matter of time.
