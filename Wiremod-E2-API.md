@@ -8,7 +8,7 @@
 |![image][ref-e]:higPiston(![image][ref-n])|![image][ref-n]|Returns the piston highest point angle in degrees by an integer key|
 |![image][ref-e]:higPiston(![image][ref-s])|![image][ref-n]|Returns the piston highest point angle in degrees by a string key|
 |![image][ref-e]:lowPiston(![image][ref-n])|![image][ref-n]|Returns the piston lowest point angle in degrees by an integer key|
-|![image][ref-e]:lowPiston(![image][ref-s])|![image][ref-n]|Returns the piston lowest point angle by a string key|
+|![image][ref-e]:lowPiston(![image][ref-s])|![image][ref-n]|Returns the piston lowest point angle in degrees by a string key|
 |![image][ref-e]:remPiston(![image][ref-n])|![image][ref-e]|Removes the piston by an integer key|
 |![image][ref-e]:remPiston(![image][ref-s])|![image][ref-e]|Removes the piston by a string key|
 |![image][ref-e]:setPistonSign(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a sign-timed piston by an integer key and highest point angle in degrees|
