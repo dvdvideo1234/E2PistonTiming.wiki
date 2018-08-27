@@ -1,6 +1,6 @@
 If you have trouble using a bunch of `IF` statements when you make a prop engine, I am your savior.
 This addon automatically controls the piston timing for you
 
-You can subscribe to the workshop here: [WORKSHOP](https://steamcommunity.com/sharedfiles/filedetails/?id=1493837859)
+You can subscribe to it in the workshop here: [WORKSHOP](https://steamcommunity.com/sharedfiles/filedetails/?id=1493837859)
 
 [![](http://img.youtube.com/vi/_J7DAFFSeQM/0.jpg)](http://www.youtube.com/watch?v=_J7DAFFSeQM "")
