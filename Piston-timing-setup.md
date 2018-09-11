@@ -5,17 +5,17 @@ It is always nice if your engine crankshaft is the actual Expression2 chip, so y
 
 When you want to use the internal piston functionality, the first thing you must do is attach a piston to the [entity](http://wiki.garrysmod.com/page/Category:Entity), which your pistons are roped to. You must use the piston's starting angle, which can be provided by your shaft bearing relative to the wire [GPS](http://wiki.garrysmod.com/page/Entity/GetPos). The angle format used is `0/180/-180/0` Rotate the crankshaft so that the piston your are timing goes to the position where its distance to the crankshaft is the longest. Save the angle that the [E2](https://github.com/wiremod/wire/wiki/Expression-2) [GPS](https://github.com/wiremod/wire/blob/master/lua/entities/gmod_wire_gps.lua) [bearing](https://github.com/wiremod/wire/blob/1174ae853999ad95cb683bc4d58c2b304275de8b/lua/entities/gmod_wire_expression2/core/entity.lua#L238) provides. Let's say the value is `45` degrees, so to attach a piston you must use a key and the starting angle above. There are two options for the piston force function. The first one is a sign function so you can call:
 ```
-Shaft:setPistonSign(<key>, <angle>)
+Shaft:setPistonSign(<key>, <angle_top>)
 ```
-Where `<key>` is the key which stores the piston information it can be a string ![image][ref-s] or a number ![image][ref-n]. The second argument `<angle>` represents ( `45` in the example: `Shaft:setPistonSign("Red",45)` ) the bearing amount which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point ). If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. The option calculates the [`sin()`](https://en.wikipedia.org/wiki/Sine) function internally so it might be slower:
+Where `<key>` is the key which stores the piston information it can be a string ![image][ref-s] or a number ![image][ref-n]. The second argument `<angle_top>` represents ( `45` in the example: `Shaft:setPistonSign("Red",45)` ) the bearing amount which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point ). If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. The option calculates the [`sin()`](https://en.wikipedia.org/wiki/Sine) function internally so it might be slower:
 ```
-Shaft:setPistonWave(<key>, <angle>)
+Shaft:setPistonWave(<key>, <angle_top>)
 ```
 The third option is using vector cross-product timings for the pistons timings If you wish to use it then you must call:
 ```
-Shaft:setPistonCrossWave(<key>, <vector_top>, <entity_base>, <vecror_axis>)
+Shaft:setPistonCrossWave(<key>, <vector_top>, <entity_base>, <vector_axis>)
 ```
-The first parameter you know what it does ( as described above ) and will not be explained what it does. The <vector_top> is the vector equivalent of above API-s <angle> is local vector relative to the entity <entity_base> The <entity_base> is the base prop you have been using for constraining everything to ( e.g. sliders, ball-sockets, axises, but **NO** ropes ). The <vecror_axis> parameter is the local axis that the cross product must be compared with. This will result in waveform output. For obtaining a sign output, initialize the piston as `setPistonCrossSign`. By doing that you are forcing the API to use a sign function on the dot product result between the cross product and the local axis.
+The first parameter you know what it does ( as described above ) and will not be explained what it does. The <vector_top> is the vector equivalent of above API-s <angle_top> is local vector relative to the entity <entity_base>, which points to the top direction of the piston. The <entity_base> is the base prop you have been using for constraining everything to ( e.g. sliders, ball-sockets, axises, but **NO** ropes ). The <vector_axis> parameter is the local axis that the cross product must be compared with. This will result in waveform output. For obtaining a sign output, initialize the piston as `setPistonCrossSign`. By doing that you are forcing the API to use a sign function on the dot product result between the cross product and the local axis.
 
 [ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png
 [ref-s]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-s.png
