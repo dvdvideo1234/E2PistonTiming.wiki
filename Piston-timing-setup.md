@@ -9,7 +9,11 @@ Where `<key>` is the key which stores the piston information it can be a string 
 ```
 Shaft:setPistonWave(<key>, <angle>)
 ```
-The third option is using vector cross-product timings for the pistons 
+The third option is using vector cross-product timings for the pistons timings If you wish to use it then you must call:
+```
+Shaft:setPistonCrossWave(<key>, <vector_top>, <entity_base>, <vecror_axis>)
+```
+The first parameter you know what it does ( as described above ) and will not be explained what it does. The <vector_top> is the vector equivalent of above API-s <angle> is local vector relative to the entity <entity_base> The <entity_base> is the base prop you have been using for constraining everything to ( e.g. sliders, ball-sockets, axises, but **NO** ropes ). The <vecror_axis> parameter is the local axis that the cross product must be compared with. Whis will resilt in waveform output. For obraining a sign output, initialize the piston as `setPistonCrossSign`. By doing that you are forcing the API to use a sign function on the dot product result between the cross product and the local axis.
 
 **If you use the bearing from the piston's nearest point then its rotation [becomes reversed](https://youtu.be/_J7DAFFSeQM?t=5m6s)**
 
