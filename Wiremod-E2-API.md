@@ -4,19 +4,28 @@
 |![image][ref-e]:clrPiston(![image][ref-xxx])|![image][ref-e]|Clears all pistons from the `E2` chip|
 |![image][ref-e]:cntPiston(![image][ref-xxx])|![image][ref-n]|Returns the count of integer piston keys|
 |![image][ref-e]:getPiston(![image][ref-n],![image][ref-n])|![image][ref-n]|Returns piston bearing timing by an integer key|
+|![image][ref-e]:getPiston(![image][ref-n],![image][ref-v])|![image][ref-n]|Returns piston vector timing by an integer key|
 |![image][ref-e]:getPiston(![image][ref-s],![image][ref-n])|![image][ref-n]|Returns piston bearing timing by a string key|
+|![image][ref-e]:getPiston(![image][ref-s],![image][ref-v])|![image][ref-n]|Returns piston vector timing by a string key|
+|![image][ref-e]:getPistonBase(![image][ref-s])|![image][ref-e]|Returns the base entity of the engine|
 |![image][ref-e]:higPiston(![image][ref-n])|![image][ref-n]|Returns the piston highest point angle in degrees by an integer key|
 |![image][ref-e]:higPiston(![image][ref-s])|![image][ref-n]|Returns the piston highest point angle in degrees by a string key|
+|![image][ref-e]:isPistonCross(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in cross-product mode by an integer key|
+|![image][ref-e]:isPistonCross(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in cross-product mode by an integer key|
+|![image][ref-e]:isPistonSign(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in sign mode by an integer key|
+|![image][ref-e]:isPistonSign(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in sign mode by a string key|
+|![image][ref-e]:isPistonWave(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in wave mode by an integer key|
+|![image][ref-e]:isPistonWave(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in wave mode by a string key|
 |![image][ref-e]:lowPiston(![image][ref-n])|![image][ref-n]|Returns the piston lowest point angle in degrees by an integer key|
 |![image][ref-e]:lowPiston(![image][ref-s])|![image][ref-n]|Returns the piston lowest point angle in degrees by a string key|
 |![image][ref-e]:remPiston(![image][ref-n])|![image][ref-e]|Removes the piston by an integer key|
 |![image][ref-e]:remPiston(![image][ref-s])|![image][ref-e]|Removes the piston by a string key|
+|![image][ref-e]:setPistonCross(![image][ref-n],![image][ref-v],![image][ref-e],![image][ref-v])|![image][ref-e]|Creates a cross-product-timed piston by an integer key and highest point local vector|
+|![image][ref-e]:setPistonCross(![image][ref-s],![image][ref-v],![image][ref-e],![image][ref-v])|![image][ref-e]|Creates a cross-product-timed piston by an integer key and highest point local vector|
 |![image][ref-e]:setPistonSign(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a sign-timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:setPistonSign(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a sign-timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:setPistonWave(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a wave-timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:setPistonWave(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a wave-timed piston by a string key and highest point angle in degrees|
-|![image][ref-e]:wavPiston(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in wave mode by an integer key|
-|![image][ref-e]:wavPiston(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in wave mode by a string key|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
