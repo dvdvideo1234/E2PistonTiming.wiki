@@ -10,8 +10,10 @@
 |![image][ref-e]:getPistonBase(![image][ref-s])|![image][ref-e]|Returns the base entity of the engine|
 |![image][ref-e]:higPiston(![image][ref-n])|![image][ref-n]|Returns the piston highest point angle in degrees by an integer key|
 |![image][ref-e]:higPiston(![image][ref-s])|![image][ref-n]|Returns the piston highest point angle in degrees by a string key|
-|![image][ref-e]:isPistonCross(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [cross-product](https://en.wikipedia.org/wiki/Cross_product) mode by an integer key|
-|![image][ref-e]:isPistonCross(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [cross-product](https://en.wikipedia.org/wiki/Cross_product) mode by a string key|
+|![image][ref-e]:isPistonCross(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [cross-product](https://en.wikipedia.org/wiki/Cross_product) [wave](https://en.wikipedia.org/wiki/Sine) mode by an integer key|
+|![image][ref-e]:isPistonCross(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [cross-product](https://en.wikipedia.org/wiki/Cross_product) [wave](https://en.wikipedia.org/wiki/Sine) mode by a string key|
+|![image][ref-e]:isPistonCrossSign(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [cross-product](https://en.wikipedia.org/wiki/Cross_product) [sign](https://en.wikipedia.org/wiki/Sign_function) mode by an integer key|
+|![image][ref-e]:isPistonCrossSign(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [cross-product](https://en.wikipedia.org/wiki/Cross_product) [sign](https://en.wikipedia.org/wiki/Sign_function) mode by a string key|
 |![image][ref-e]:isPistonSign(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [sign](https://en.wikipedia.org/wiki/Sign_function) mode by an integer key|
 |![image][ref-e]:isPistonSign(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [sign](https://en.wikipedia.org/wiki/Sign_function) mode by a string key|
 |![image][ref-e]:isPistonWave(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [wave](https://en.wikipedia.org/wiki/Sine) mode by an integer key|
