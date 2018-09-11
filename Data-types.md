@@ -5,7 +5,7 @@
 |![image][ref-c]|[`Complex`](https://en.wikipedia.org/wiki/Complex_number) number|
 |![image][ref-e]|[`Entity`](https://en.wikipedia.org/wiki/Entity) class|
 |![image][ref-xm2]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 2x2|
-|![image][ref-m]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics))|
+|![image][ref-m]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 3x3|
 |![image][ref-xm4]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 4x4|
 |![image][ref-n]|[`Number`](https://en.wikipedia.org/wiki/Number)|
 |![image][ref-q]|[`Quaternion`](https://en.wikipedia.org/wiki/Quaternion)|
