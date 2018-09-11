@@ -15,7 +15,7 @@
 |![image][ref-xv2]|[`Vactor`](https://en.wikipedia.org/wiki/Euclidean_vector) 2D class|
 |![image][ref-v]|[`Vector`](https://en.wikipedia.org/wiki/Euclidean_vector) 3D class|
 |![image][ref-xv4]|[`Vactor`](https://en.wikipedia.org/wiki/4D_vector) 4D class|
-|![image][ref-xrd]|[`Ranger data`](https://github.com/wiremod/wire/wiki/Expression-2#BuiltIn_Ranger) class|
+|![image][ref-xrd]|[`RangerData`](https://github.com/wiremod/wire/wiki/Expression-2#BuiltIn_Ranger) class|
 |![image][ref-xwl]|[`Wire link`](https://github.com/wiremod/wire/wiki/Expression-2#Wirelink) class|
 |![image][ref-xfs]|[`Flash sensor`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/FSensor) class|
 |![image][ref-xsc]|[`State controller`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/StControl) class|
