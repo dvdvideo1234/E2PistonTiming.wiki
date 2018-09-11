@@ -9,7 +9,9 @@
 |![image][ref-e]:getPiston(![image][ref-s],![image][ref-v])|![image][ref-n]|Returns piston vector timing by a string key|
 |![image][ref-e]:getPistonBase(![image][ref-s])|![image][ref-e]|Returns the base entity of the engine|
 |![image][ref-e]:higPiston(![image][ref-n])|![image][ref-n]|Returns the piston highest point angle in degrees by an integer key|
+|![image][ref-e]:higPiston(![image][ref-n])|![image][ref-v]|Returns the piston highest point angle in degrees by an integer key|
 |![image][ref-e]:higPiston(![image][ref-s])|![image][ref-n]|Returns the piston highest point angle in degrees by a string key|
+|![image][ref-e]:higPiston(![image][ref-s])|![image][ref-v]|Returns the piston highest point angle in degrees by a string key|
 |![image][ref-e]:isPistonCrossSign(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [cross-product](https://en.wikipedia.org/wiki/Cross_product) [sign](https://en.wikipedia.org/wiki/Sign_function) mode by an integer key|
 |![image][ref-e]:isPistonCrossSign(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [cross-product](https://en.wikipedia.org/wiki/Cross_product) [sign](https://en.wikipedia.org/wiki/Sign_function) mode by a string key|
 |![image][ref-e]:isPistonCrossWave(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [cross-product](https://en.wikipedia.org/wiki/Cross_product) [wave](https://en.wikipedia.org/wiki/Sine) mode by an integer key|
@@ -19,7 +21,9 @@
 |![image][ref-e]:isPistonWave(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [wave](https://en.wikipedia.org/wiki/Sine) mode by an integer key|
 |![image][ref-e]:isPistonWave(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [wave](https://en.wikipedia.org/wiki/Sine) mode by a string key|
 |![image][ref-e]:lowPiston(![image][ref-n])|![image][ref-n]|Returns the piston lowest point angle in degrees by an integer key|
+|![image][ref-e]:lowPiston(![image][ref-n])|![image][ref-v]|Returns the piston lowest point angle in degrees by an integer key|
 |![image][ref-e]:lowPiston(![image][ref-s])|![image][ref-n]|Returns the piston lowest point angle in degrees by a string key|
+|![image][ref-e]:lowPiston(![image][ref-s])|![image][ref-v]|Returns the piston lowest point angle in degrees by a string key|
 |![image][ref-e]:remPiston(![image][ref-n])|![image][ref-e]|Removes the piston by an integer key|
 |![image][ref-e]:remPiston(![image][ref-s])|![image][ref-e]|Removes the piston by a string key|
 |![image][ref-e]:setPistonCrossSign(![image][ref-n],![image][ref-v],![image][ref-e],![image][ref-v])|![image][ref-e]|Creates a [cross-product](https://en.wikipedia.org/wiki/Cross_product) timed piston with [sign](https://en.wikipedia.org/wiki/Sign_function) output by an integer key and highest point local vector|
@@ -51,3 +55,4 @@
 [ref-xfs]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xfs.png
 [ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xsc.png
 [ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xxx.png
+
