@@ -19,7 +19,7 @@
 |![image][ref-xwl]|[`Wire link`](https://github.com/wiremod/wire/wiki/Expression-2#Wirelink) class|
 |![image][ref-xfs]|[`Flash sensor`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/FSensor) class|
 |![image][ref-xsc]|[`State controller`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/StControl) class|
-|![image][ref-xxx]|[`Void`](https://en.wikipedia.org/wiki/Void_type) value|
+|![image][ref-xxx]|[`Void`](https://en.wikipedia.org/wiki/Void_type) data type|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
