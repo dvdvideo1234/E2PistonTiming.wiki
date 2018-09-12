@@ -17,8 +17,11 @@ Shaft:setPistonCrossWave(<key>, <vector_top>, <entity_base>, <vector_axis>)
 ```
 The first parameter you know what it does ( as described above ) and will not be explained what it does. The `<vector_top>` is the vector equivalent of above API-s `<angle_top>` is local vector relative to the entity `<entity_base>`, which points to the top direction of the piston. The `<entity_base>` is the base prop you have been using for constraining everything to ( e.g. sliders, ball-sockets, axises, but **NO** ropes ). The `<vector_axis>` parameter is the local axis that the cross product must be compared with. This will result in waveform output. For obtaining a sign output, initialize the piston as `setPistonCrossSign`. By doing that you are forcing the API to use a sign function on the dot product result between the cross product and the local axis.
 
+[![](http://img.youtube.com/vi/lRTNCEyE-Bk/0.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
 [![](http://img.youtube.com/vi/lRTNCEyE-Bk/1.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
 [![](http://img.youtube.com/vi/lRTNCEyE-Bk/2.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
 [![](http://img.youtube.com/vi/lRTNCEyE-Bk/3.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
+[![](http://img.youtube.com/vi/lRTNCEyE-Bk/4.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
+
 [ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png
 [ref-s]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-s.png
