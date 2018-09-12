@@ -3,14 +3,14 @@
 |![image][ref-e]:allPiston(![image][ref-xxx])|![image][ref-n]|Returns the count of all piston keys|
 |![image][ref-e]:clrPiston(![image][ref-xxx])|![image][ref-e]|Clears all pistons from the `E2` chip|
 |![image][ref-e]:cntPiston(![image][ref-xxx])|![image][ref-n]|Returns the count of integer piston keys|
-|![image][ref-e]:getMaxPiston(![image][ref-n])|![image][ref-n]|Returns the piston highest point angle in degrees by an integer key|
-|![image][ref-e]:getMaxPiston(![image][ref-n])|![image][ref-v]|Returns the piston highest point angle in degrees by an integer key|
-|![image][ref-e]:getMaxPiston(![image][ref-s])|![image][ref-n]|Returns the piston highest point angle in degrees by a string key|
-|![image][ref-e]:getMaxPiston(![image][ref-s])|![image][ref-v]|Returns the piston highest point angle in degrees by a string key|
-|![image][ref-e]:getMinPiston(![image][ref-n])|![image][ref-n]|Returns the piston lowest point angle in degrees by an integer key|
-|![image][ref-e]:getMinPiston(![image][ref-n])|![image][ref-v]|Returns the piston lowest point angle in degrees by an integer key|
-|![image][ref-e]:getMinPiston(![image][ref-s])|![image][ref-n]|Returns the piston lowest point angle in degrees by a string key|
-|![image][ref-e]:getMinPiston(![image][ref-s])|![image][ref-v]|Returns the piston lowest point angle in degrees by a string key|
+|![image][ref-e]:getMaxPiston(![image][ref-n])|![image][ref-n]|Returns the piston highest point parameter by an integer key|
+|![image][ref-e]:getMaxPiston(![image][ref-n])|![image][ref-v]|Returns the piston highest point parameter by an integer key|
+|![image][ref-e]:getMaxPiston(![image][ref-s])|![image][ref-n]|Returns the piston highest point parameter by a string key|
+|![image][ref-e]:getMaxPiston(![image][ref-s])|![image][ref-v]|Returns the piston highest point parameter by a string key|
+|![image][ref-e]:getMinPiston(![image][ref-n])|![image][ref-n]|Returns the piston lowest point parameter by an integer key|
+|![image][ref-e]:getMinPiston(![image][ref-n])|![image][ref-v]|Returns the piston lowest point parameter by an integer key|
+|![image][ref-e]:getMinPiston(![image][ref-s])|![image][ref-n]|Returns the piston lowest point parameter by a string key|
+|![image][ref-e]:getMinPiston(![image][ref-s])|![image][ref-v]|Returns the piston lowest point parameter by a string key|
 |![image][ref-e]:getPiston(![image][ref-n],![image][ref-n])|![image][ref-n]|Returns piston bearing timing by an integer key|
 |![image][ref-e]:getPiston(![image][ref-n],![image][ref-v])|![image][ref-n]|Returns piston vector timing by an integer key|
 |![image][ref-e]:getPiston(![image][ref-s],![image][ref-n])|![image][ref-n]|Returns piston bearing timing by a string key|
