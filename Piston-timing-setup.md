@@ -16,9 +16,9 @@ Shaft:setPistonWave(<key>, <angle_top>)
 ```
 The third option is using vector cross-product timings for the pistons timings If you wish to use it then you must call:
 ```
-Shaft:setPistonCrossWave(<key>, <vector_top>, <vector_axis>, <entity_base>)
+Shaft:setPistonWaveX(<key>, <vector_top>, <vector_axis>, <entity_base>)
 ```
-The first parameter you know what it does ( as described above ) and will not be explained what it does. The `<vector_top>` is the vector equivalent of above API-s `<angle_top>` is local vector relative to the entity `<entity_base>`, which points to the top direction of the piston. The `<entity_base>` is the base prop you have been using for constraining everything to ( e.g. sliders, ball-sockets, axises, but **NO** ropes ). The `<vector_axis>` parameter is the local axis that the cross product must be compared with. This will result in waveform output. For obtaining a sign output, initialize the piston as `setPistonCrossSign`. By doing that you are forcing the API to use a sign function on the dot product result between the cross product and the local axis.
+The first parameter you know what it does ( as described above ) and will not be explained further. The `<vector_top>` is the vector equivalent of above API-s `<angle_top>` is local vector relative to the entity `<entity_base>`, which points to the top direction of the piston. The `<entity_base>` is the base prop you have been using for constraining everything to ( e.g. sliders, ball-sockets, axes, but **NO** ropes ) a.k.a. the engine main prop. The `<vector_axis>` parameter is the local axis that the cross product must be compared with. This will result in [waveform](https://en.wikipedia.org/wiki/Sine) output. For obtaining a [sign](https://en.wikipedia.org/wiki/Sign_function) output, initialize the piston as `setPistonSignX`. By doing that you are forcing the API to use a sign function on the dot product result between the cross product and the local axis.
 
 [ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png
 [ref-s]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-s.png
