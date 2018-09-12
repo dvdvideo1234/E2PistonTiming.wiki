@@ -1,5 +1,8 @@
 It is always nice if your engine crankshaft is the actual Expression2 chip, so you will have internal parameterization for calculating the pistons control angle directions, rather than dedicated props which do the exact thing like a line of Expression2 code does. A good example of that is replacing the [GPS](https://github.com/wiremod/wire/blob/master/lua/entities/gmod_wire_gps.lua) of the piston with a local offset vector relative to the engine's base entity:
-[![](http://img.youtube.com/vi/lRTNCEyE-Bk/0.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
+
+[![](http://img.youtube.com/vi/lRTNCEyE-Bk/1.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
+[![](http://img.youtube.com/vi/lRTNCEyE-Bk/2.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
+[![](http://img.youtube.com/vi/lRTNCEyE-Bk/3.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
 
 **If you use the bearing from the piston's nearest point then its rotation [becomes reversed](https://youtu.be/_J7DAFFSeQM?t=5m6s)**
 
@@ -16,11 +19,6 @@ The third option is using vector cross-product timings for the pistons timings I
 Shaft:setPistonCrossWave(<key>, <vector_top>, <entity_base>, <vector_axis>)
 ```
 The first parameter you know what it does ( as described above ) and will not be explained what it does. The `<vector_top>` is the vector equivalent of above API-s `<angle_top>` is local vector relative to the entity `<entity_base>`, which points to the top direction of the piston. The `<entity_base>` is the base prop you have been using for constraining everything to ( e.g. sliders, ball-sockets, axises, but **NO** ropes ). The `<vector_axis>` parameter is the local axis that the cross product must be compared with. This will result in waveform output. For obtaining a sign output, initialize the piston as `setPistonCrossSign`. By doing that you are forcing the API to use a sign function on the dot product result between the cross product and the local axis.
-
-[![](http://img.youtube.com/vi/lRTNCEyE-Bk/1.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
-[![](http://img.youtube.com/vi/lRTNCEyE-Bk/2.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
-[![](http://img.youtube.com/vi/lRTNCEyE-Bk/3.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
-[![](http://img.youtube.com/vi/lRTNCEyE-Bk/4.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
 
 [ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png
 [ref-s]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-s.png
