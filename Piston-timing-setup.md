@@ -21,7 +21,7 @@ Shaft:setPistonWaveX(<key>, <vector_top>, <vector_axis>, <entity_base>)
 The first parameter you know what it does ( as described above ) and will not be explained further. The `<vector_top>` is the vector equivalent of above API's `<angle_top>` is local vector relative to the entity `<entity_base>`, which points to the top direction of the piston. The `<entity_base>` is the base prop you have been using for constraining everything to ( e.g. sliders, ball-sockets, axes, but **NO** ropes ) a.k.a. the engine main prop. The `<vector_axis>` parameter is the local axis that the cross product must be compared with. This will result in [waveform](https://en.wikipedia.org/wiki/Sine) output. For obtaining a [sign](https://en.wikipedia.org/wiki/Sign_function) output, initialize the piston as `setPistonSignX`. By doing that you are forcing the API to use a sign function on the dot product result between the cross product and the local axis.
 
 If you want to obtain a [ramp](https://en.wikipedia.org/wiki/Ramp_function) piston signal, you must use the following API.
-This poston mode works kinda like a [sine](https://en.wikipedia.org/wiki/Sine) but uses [triangilar](https://en.wikipedia.org/wiki/Triangle_wave) control signal instead where the maximum module is acheved at `+90/-90` degrees relatibe to the highest piston point and a  minimum at `+180/-180/0` degrees.
+This piston mode works kinda like a [sine](https://en.wikipedia.org/wiki/Sine) but uses [triangilar](https://en.wikipedia.org/wiki/Triangle_wave) control signal instead where the maximum module is acheved at `+90/-90` degrees relatibe to the highest piston point and a minimum at `+180/-180/0` degrees.
 ```
 Shaft:setPistonRamp(<key>, <angle_top>)
 ```
