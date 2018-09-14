@@ -1,4 +1,4 @@
-#### For example, the Expression2 snippets below are equivalent and are also presented [how they are used in E2 `Chip` here](https://github.com/dvdvideo1234/E2PistonTiming/blob/master/data/Expression2/equivalent.txt) using a top piston configuration of `55.306` degrees as a number and vector. The value `VBER` is actually the same angle value but represented as a local vector relative to the crankshaft.
+#### For example, the Expression2 snippets below are equivalent and are also presented [how they are used in E2 `Chip` here](https://github.com/dvdvideo1234/E2PistonTiming/blob/master/data/Expression2/equivalent.txt) using a top piston configuration of `55.306` degrees as a number and vector. The value `VBER` is actually the same angle value but represented as a local vector relative to the crankshaft. The value `Base` is the base prop of your engine that your crankshaft is axised to and `Chip` is the entity based to which the bearing is calculated.
 
 #### Sign timing
 Initialization:  
