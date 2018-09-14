@@ -24,7 +24,7 @@ Usage:
 `Chip:getPiston(1, BER)`  
 
 ### When using bearing data as a vector ![](https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-v.png)
-#### Cross product sign timing (5)
+#### Cross product sign timing (6)
 Initialization:  
 `VBER = vec(0.601048110939,-0.79921284295,0)`
 `Chip:setPistonSignX(1,vec(-1,0,0),vec(0,1,0),Base)`  
@@ -32,7 +32,7 @@ Usage:
 `BER = VBER:rotate(Chip:angles())`  
 `Chip:getPiston(1, BER)`  
 
-#### Cross product wave timing (4)
+#### Cross product wave timing (5)
 Initialization:  
 `VBER = vec(0.601048110939,-0.79921284295,0)`  
 `Chip:setPistonWaveX(1,vec(-1,0,0),vec(0,1,0),Base)`  
