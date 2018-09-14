@@ -1,12 +1,17 @@
 ### For example, the Expression2 snippets below are equivalent and are also presented [how they are used in E2 `Chip` here](https://github.com/dvdvideo1234/E2PistonTiming/blob/master/data/Expression2/equivalent.txt) using a top piston configuration of `55.306` degrees as a number and vector.
 
 #### **Sign timing**
-Initialization: `Chip:setPistonSign(1, 55.306)`  
-Usage: `BER = Chip:bearing(GPS)` `Chip:getPiston(1, BER)`  
+Initialization: `Chip:setPistonSign(1, 55.306)`
+Usage: `BER = Chip:bearing(GPS)` `Chip:getPiston(1, BER)`
 #### Wave timing
-
+Initialization: `Chip:setPistonWave(1, 55.306)`
+Usage: `BER = Chip:bearing(GPS)` `Chip:getPiston(1, BER)`
 #### Cross product sign timing
-
+Initialization: `Chip:setPistonSignX(1,vec(-1,0,0),vec(0,1,0),Base)`
+Usage: `BER = Chip:bearing(GPS)` `Chip:getPiston(1, BER)`
 #### Cross product wave timing
-
+Initialization: `Chip:setPistonWaveX(1,vec(-1,0,0),vec(0,1,0),Base)`
+Usage: `BER = Chip:bearing(GPS)` `Chip:getPiston(1, BER)`
 #### Symmetrical triangular ramp timing
+Initialization: `Chip:setPistonRamp(1, 55.306)`
+Usage: `BER = Chip:bearing(GPS)` `Chip:getPiston(1, BER)`
