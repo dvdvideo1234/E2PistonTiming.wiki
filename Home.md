@@ -1,4 +1,4 @@
-If you have trouble using a bunch of `IF` statements when you make a prop engine, I am your savior.
+If you have trouble using a [bunch of `IF` statements](https://en.wikipedia.org/wiki/Sophia_(robot)) when you make a prop engine, I am your savior.
 This addon automatically controls the piston timings for you
 
 You can subscribe to it in the workshop here: [WORKSHOP](https://steamcommunity.com/sharedfiles/filedetails/?id=1493837859)
