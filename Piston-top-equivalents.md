@@ -4,38 +4,38 @@ For example, the Expression2 snippets below are equivalent and are also presente
 ### When using bearing data as a number ![](https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png)
 #### Sign timing (1)
 Initialization:  
-`Chip:setPistonSign(1, 55.306)`  
+`Shaft:setPistonSign(1, 55.306)`  
 Usage:  
 `BER = Chip:bearing(GPS)`  
-`Chip:getPiston(1, BER)`  
+`Shaft:getPiston(1, BER)`  
 
 #### Wave timing (10)
 Initialization:  
-`Chip:setPistonWave(1, 55.306)`  
+`Shaft:setPistonWave(1, 55.306)`  
 Usage:  
 `BER = Chip:bearing(GPS)`  
-`Chip:getPiston(1, BER)`  
+`Shaft:getPiston(1, BER)`  
 
 #### Symmetrical triangular ramp timing (3)
 Initialization:  
-`Chip:setPistonRamp(1, 55.306)`  
+`Shaft:setPistonRamp(1, 55.306)`  
 Usage:  
 `BER = Chip:bearing(GPS)`  
-`Chip:getPiston(1, BER)`  
+`Shaft:getPiston(1, BER)`  
 
 ### When using bearing data as a vector ![](https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-v.png)
 #### Cross product sign timing (6)
 Initialization:  
 `VBER = vec(0.601048110939,-0.79921284295,0)`
-`Chip:setPistonSignX(1,vec(-1,0,0),vec(0,1,0),Base)`  
+`Shaft:setPistonSignX(1,vec(-1,0,0),vec(0,1,0),Base)`  
 Usage:  
-`BER = VBER:rotate(Chip:angles())`  
-`Chip:getPiston(1, BER)`  
+`BER = VBER:rotate(Shaft:angles())`  
+`Shaft:getPiston(1, BER)`  
 
 #### Cross product wave timing (5)
 Initialization:  
 `VBER = vec(0.601048110939,-0.79921284295,0)`  
-`Chip:setPistonWaveX(1,vec(-1,0,0),vec(0,1,0),Base)`  
+`Shaft:setPistonWaveX(1,vec(-1,0,0),vec(0,1,0),Base)`  
 Usage:  
-`BER = VBER:rotate(Chip:angles())`  
-`Chip:getPiston(1, BER)`  
+`BER = VBER:rotate(Shaft:angles())`  
+`Shaft:getPiston(1, BER)`  
