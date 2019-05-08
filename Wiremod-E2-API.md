@@ -3,14 +3,6 @@
 |![image][ref-e]:allPiston(![image][ref-xxx])|![image][ref-n]|Returns the count of all piston keys|
 |![image][ref-e]:clrPiston(![image][ref-xxx])|![image][ref-e]|Clears all pistons from the `E2` chip|
 |![image][ref-e]:cntPiston(![image][ref-xxx])|![image][ref-n]|Returns the count of integer piston keys|
-|![image][ref-e]:getMaxPiston(![image][ref-n])|![image][ref-n]|Returns the piston highest point parameter by an integer key|
-|![image][ref-e]:getMaxPiston(![image][ref-n])|![image][ref-v]|Returns the piston highest point parameter by an integer key|
-|![image][ref-e]:getMaxPiston(![image][ref-s])|![image][ref-n]|Returns the piston highest point parameter by a string key|
-|![image][ref-e]:getMaxPiston(![image][ref-s])|![image][ref-v]|Returns the piston highest point parameter by a string key|
-|![image][ref-e]:getMinPiston(![image][ref-n])|![image][ref-n]|Returns the piston lowest point parameter by an integer key|
-|![image][ref-e]:getMinPiston(![image][ref-n])|![image][ref-v]|Returns the piston lowest point parameter by an integer key|
-|![image][ref-e]:getMinPiston(![image][ref-s])|![image][ref-n]|Returns the piston lowest point parameter by a string key|
-|![image][ref-e]:getMinPiston(![image][ref-s])|![image][ref-v]|Returns the piston lowest point parameter by a string key|
 |![image][ref-e]:getPiston(![image][ref-n],![image][ref-n])|![image][ref-n]|Returns piston bearing timing by an integer key|
 |![image][ref-e]:getPiston(![image][ref-n],![image][ref-v])|![image][ref-n]|Returns piston vector timing by an integer key|
 |![image][ref-e]:getPiston(![image][ref-s],![image][ref-n])|![image][ref-n]|Returns piston bearing timing by a string key|
@@ -19,6 +11,15 @@
 |![image][ref-e]:getPistonAxis(![image][ref-s])|![image][ref-v]|Returns shaft rotation axis by a string key|
 |![image][ref-e]:getPistonBase(![image][ref-n])|![image][ref-e]|Returns the engine base entity by an integer key|
 |![image][ref-e]:getPistonBase(![image][ref-s])|![image][ref-e]|Returns the engine base entity by a string key|
+|![image][ref-e]:getPistonMax(![image][ref-n])|![image][ref-n]|Returns the piston number highest point parameter by an integer key|
+|![image][ref-e]:getPistonMax(![image][ref-s])|![image][ref-n]|Returns the piston number highest point parameter by a string key|
+|![image][ref-e]:getPistonMaxX(![image][ref-n])|![image][ref-v]|Returns the piston vector highest point parameter by an integer key|
+|![image][ref-e]:getPistonMaxX(![image][ref-s])|![image][ref-v]|Returns the piston vector highest point parameter by a string key|
+|![image][ref-e]:getPistonMin(![image][ref-n])|![image][ref-n]|Returns the piston number lowest point parameter by an integer key|
+|![image][ref-e]:getPistonMin(![image][ref-s])|![image][ref-n]|Returns the piston number lowest point parameter by a string key|
+|![image][ref-e]:getPistonMinX(![image][ref-n])|![image][ref-v]|Returns the piston vector lowest point parameter by an integer key|
+|![image][ref-e]:getPistonMinX(![image][ref-s])|![image][ref-v]|Returns the piston vector lowest point parameter by a string key|
+|![image][ref-e]:getPistonTop(![image][ref-v])|![image][ref-v]|Returns the crankshaft roll direction vector relative to the engine base|
 |![image][ref-e]:isPistonRamp(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) mode by an integer key|
 |![image][ref-e]:isPistonRamp(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) mode by a string key|
 |![image][ref-e]:isPistonSign(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by an integer key|
