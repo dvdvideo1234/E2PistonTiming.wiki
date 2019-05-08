@@ -1,14 +1,17 @@
+|ˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑInstanceˑcreatorˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
+|--------------------------------------------------------------------------------|-----|-------------|
+
 |ˑˑˑˑEntityˑwiremodˑextensionsˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |-----------------------------------|-----|-------------|
 |![image][ref-e]:allPiston(![image][ref-xxx])|![image][ref-n]|Returns the count of all piston keys|
-|![image][ref-e]:clrPiston(![image][ref-xxx])|![image][ref-e]|Clears all pistons from the `E2` chip|
+|![image][ref-e]:clrPiston(![image][ref-xxx])|![image][ref-e]|Clears the pistons from the `E2` chip|
 |![image][ref-e]:cntPiston(![image][ref-xxx])|![image][ref-n]|Returns the count of integer piston keys|
-|![image][ref-e]:getPiston(![image][ref-n],![image][ref-n])|![image][ref-n]|Returns piston bearing timing by an integer key|
-|![image][ref-e]:getPiston(![image][ref-n],![image][ref-v])|![image][ref-n]|Returns piston vector timing by an integer key|
-|![image][ref-e]:getPiston(![image][ref-s],![image][ref-n])|![image][ref-n]|Returns piston bearing timing by a string key|
-|![image][ref-e]:getPiston(![image][ref-s],![image][ref-v])|![image][ref-n]|Returns piston vector timing by a string key|
-|![image][ref-e]:getPistonAxis(![image][ref-n])|![image][ref-v]|Returns shaft rotation axis by an integer key|
-|![image][ref-e]:getPistonAxis(![image][ref-s])|![image][ref-v]|Returns shaft rotation axis by a string key|
+|![image][ref-e]:getPiston(![image][ref-n],![image][ref-n])|![image][ref-n]|Returns the piston bearing timing by an integer key|
+|![image][ref-e]:getPiston(![image][ref-n],![image][ref-v])|![image][ref-n]|Returns the piston vector timing by an integer key|
+|![image][ref-e]:getPiston(![image][ref-s],![image][ref-n])|![image][ref-n]|Returns the piston bearing timing by a string key|
+|![image][ref-e]:getPiston(![image][ref-s],![image][ref-v])|![image][ref-n]|Returns the piston vector timing by a string key|
+|![image][ref-e]:getPistonAxis(![image][ref-n])|![image][ref-v]|Returns the shaft rotation axis by an integer key|
+|![image][ref-e]:getPistonAxis(![image][ref-s])|![image][ref-v]|Returns the shaft rotation axis by a string key|
 |![image][ref-e]:getPistonBase(![image][ref-n])|![image][ref-e]|Returns the engine base entity by an integer key|
 |![image][ref-e]:getPistonBase(![image][ref-s])|![image][ref-e]|Returns the engine base entity by a string key|
 |![image][ref-e]:getPistonMax(![image][ref-n])|![image][ref-n]|Returns the piston number highest point parameter by an integer key|
@@ -30,17 +33,17 @@
 |![image][ref-e]:isPistonWave(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`wave`](https://en.wikipedia.org/wiki/Sine) mode by a string key|
 |![image][ref-e]:isPistonWaveX(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) [`wave`](https://en.wikipedia.org/wiki/Sine) mode by an integer key|
 |![image][ref-e]:isPistonWaveX(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) [`wave`](https://en.wikipedia.org/wiki/Sine) mode by a string key|
-|![image][ref-e]:putPistonAxis(![image][ref-n])|![image][ref-e]|Stores the base prop [`local-axis`](https://en.wikipedia.org/wiki/Cartesian_coordinate_system) to use with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
-|![image][ref-e]:putPistonAxis(![image][ref-n],![image][ref-n])|![image][ref-e]|Stores the base prop [`local-axis`](https://en.wikipedia.org/wiki/Cartesian_coordinate_system) to use with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
-|![image][ref-e]:putPistonAxis(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Stores the base prop [`local-axis`](https://en.wikipedia.org/wiki/Cartesian_coordinate_system) to use with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
-|![image][ref-e]:putPistonAxis(![image][ref-r])|![image][ref-e]|Stores the base prop [`local-axis`](https://en.wikipedia.org/wiki/Cartesian_coordinate_system) to use with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
-|![image][ref-e]:putPistonAxis(![image][ref-v])|![image][ref-e]|Stores the base prop [`local-axis`](https://en.wikipedia.org/wiki/Cartesian_coordinate_system) to use with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
-|![image][ref-e]:putPistonAxis(![image][ref-xv2])|![image][ref-e]|Stores the base prop [`local-axis`](https://en.wikipedia.org/wiki/Cartesian_coordinate_system) to use with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
-|![image][ref-e]:putPistonBase(![image][ref-e])|![image][ref-e]|Stores the base prop to use with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
+|![image][ref-e]:putPistonAxis(![image][ref-n])|![image][ref-e]|Stores the base prop local axis vector used with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
+|![image][ref-e]:putPistonAxis(![image][ref-n],![image][ref-n])|![image][ref-e]|Stores the base prop local axis vector used with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
+|![image][ref-e]:putPistonAxis(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Stores the base prop local axis vector used with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
+|![image][ref-e]:putPistonAxis(![image][ref-r])|![image][ref-e]|Stores the base prop local axis vector used with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
+|![image][ref-e]:putPistonAxis(![image][ref-v])|![image][ref-e]|Stores the base prop local axis vector used with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
+|![image][ref-e]:putPistonAxis(![image][ref-xv2])|![image][ref-e]|Stores the base prop local axis vector used with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
+|![image][ref-e]:putPistonBase(![image][ref-e])|![image][ref-e]|Stores the base prop entity used with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
 |![image][ref-e]:remPiston(![image][ref-n])|![image][ref-e]|Removes the piston by an integer key|
 |![image][ref-e]:remPiston(![image][ref-s])|![image][ref-e]|Removes the piston by a string key|
-|![image][ref-e]:resPistonAxis(![image][ref-xxx])|![image][ref-e]|Clears the base prop [`local-axis`](https://en.wikipedia.org/wiki/Cartesian_coordinate_system) to use with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
-|![image][ref-e]:resPistonBase(![image][ref-xxx])|![image][ref-e]|Clears the base prop to use with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
+|![image][ref-e]:resPistonAxis(![image][ref-xxx])|![image][ref-e]|Clears the base prop local axis vector used with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
+|![image][ref-e]:resPistonBase(![image][ref-xxx])|![image][ref-e]|Clears the base prop entity used with the piston [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) functions|
 |![image][ref-e]:setPistonRamp(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:setPistonRamp(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:setPistonSign(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a [`sign`](https://en.wikipedia.org/wiki/Sign_function) timed piston by an integer key and highest point angle in degrees|
@@ -76,3 +79,4 @@
 [ref-xfs]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xfs.png
 [ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xsc.png
 [ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xxx.png
+
