@@ -1,6 +1,3 @@
-|ˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑInstanceˑcreatorˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
-|--------------------------------------------------------------------------------|-----|-------------|
-
 |ˑˑˑˑEntityˑwiremodˑextensionsˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |-----------------------------------|-----|-------------|
 |![image][ref-e]:allPiston(![image][ref-xxx])|![image][ref-n]|Returns the count of all piston keys|
