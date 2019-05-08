@@ -19,7 +19,7 @@
 |![image][ref-e]:getPistonMin(![image][ref-s])|![image][ref-n]|Returns the piston number lowest point parameter by a string key|
 |![image][ref-e]:getPistonMinX(![image][ref-n])|![image][ref-v]|Returns the piston vector lowest point parameter by an integer key|
 |![image][ref-e]:getPistonMinX(![image][ref-s])|![image][ref-v]|Returns the piston vector lowest point parameter by a string key|
-|![image][ref-e]:getPistonTop(![image][ref-v])|![image][ref-v]|Returns the crankshaft roll direction vector relative to the engine base|
+|![image][ref-e]:getPistonTopRoll(![image][ref-v])|![image][ref-v]|Returns the crankshaft roll direction vector relative to the engine base|
 |![image][ref-e]:isPistonRamp(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) mode by an integer key|
 |![image][ref-e]:isPistonRamp(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) mode by a string key|
 |![image][ref-e]:isPistonSign(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by an integer key|
