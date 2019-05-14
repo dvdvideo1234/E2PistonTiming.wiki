@@ -27,5 +27,9 @@ This piston mode works kinda like a [sine](https://en.wikipedia.org/wiki/Sine) b
 ```
 Shaft:setPistonRamp(<key>, <angle_top>)
 ```
+If you wonder how the piston forces are calculated and what laws and functions they use, you can see below where the pushing piston is defined as `+1` and the pulling piston with `-1` in general. This is done so every piston initialization to rotate the crankshaft in the same direction. Take a look at the diagram below ( I know [I suck at this](https://en.wikipedia.org/wiki/Drawing) :D ):
+![img-diagram][ref-g]
+
 [ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png
 [ref-s]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-s.png
+[ref-g]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/piston_sign.jpg
