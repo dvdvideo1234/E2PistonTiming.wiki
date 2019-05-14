@@ -23,13 +23,14 @@ The first parameter you know what it does ( as described above ) and will not be
 For obtaining a [sign](https://en.wikipedia.org/wiki/Sign_function) output, initialize the piston as `setPistonSignX`. By doing that you are forcing the API to use a sign function on the dot product result between the cross product and the local axis.
 
 If you want to obtain a [ramp](https://en.wikipedia.org/wiki/Ramp_function) piston signal, you must use the following.
-This piston mode works kinda like a [sine](https://en.wikipedia.org/wiki/Sine) but uses [triangilar](https://en.wikipedia.org/wiki/Triangle_wave) control signal instead where the maximum module is acheved at `+90/-90` degrees relative to the highest piston point and a minimum at `+180/-180/0` degrees.
+This piston mode works kinda like a [sine](https://en.wikipedia.org/wiki/Sine) but uses [triangilar](https://en.wikipedia.org/wiki/Triangle_wave) control signal instead where the maximum module is achieved at `+90/-90` degrees relative to the highest piston point and a minimum at `+180/-180/0` degrees.
 ```
 Shaft:setPistonRamp(<key>, <angle_top>)
 ```
-If you wonder how the piston forces are calculated and what laws and functions they use, you can see below where the pushing piston is defined as `+1` and the pulling piston with `-1` in general. This is done so every piston initialization to rotate the crankshaft in the same direction. Take a look at the diagram below ( I know [I suck at this](https://en.wikipedia.org/wiki/Drawing) :D ):
+If you wonder how the piston forces are calculated and what laws and functions they use, you can see below where the pushing piston is defined as `+1` and the pulling piston with `-1` in general. This is done so every piston initialization must rotate the crankshaft in the same direction. Take a look at the diagram below ( I know [I suck at this][ref-d] :D ):
 ![img-diagram][ref-g]
 
+[ref-d]: https://en.wikipedia.org/wiki/Drawing
 [ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png
 [ref-s]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-s.png
 [ref-g]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/piston_sign.jpg
