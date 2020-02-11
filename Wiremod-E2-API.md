@@ -3,6 +3,11 @@
 |![image][ref-e]:`allPiston`(![image][ref-xxx])|![image][ref-n]|Returns the count of all piston keys|
 |![image][ref-e]:`clrPiston`(![image][ref-xxx])|![image][ref-e]|Clears the pistons from the `E2` chip|
 |![image][ref-e]:`cntPiston`(![image][ref-xxx])|![image][ref-n]|Returns the count of integer piston keys|
+|![image][ref-e]:`cnvPistonMark`(![image][ref-xxx])|![image][ref-v]|Converts the crankshaft mark vector local to the base entity with general mark and base|
+|![image][ref-e]:`cnvPistonMark`(![image][ref-e])|![image][ref-v]|Converts the crankshaft mark vector local to the base entity with general mark and local base|
+|![image][ref-e]:`cnvPistonMark`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-v]|Converts the crankshaft mark vector local to the base entity with local x, y, z mark and general base|
+|![image][ref-e]:`cnvPistonMark`(![image][ref-v])|![image][ref-v]|Converts the crankshaft mark vector local to the base entity with local mark and general base|
+|![image][ref-e]:`cnvPistonMark`(![image][ref-v],![image][ref-e])|![image][ref-v]|Converts the crankshaft mark vector local to the base entity with local mark and local base|
 |![image][ref-e]:`getPiston`(![image][ref-n],![image][ref-n])|![image][ref-n]|Returns the piston bearing timing by an integer key|
 |![image][ref-e]:`getPiston`(![image][ref-n],![image][ref-v])|![image][ref-n]|Returns the piston vector timing by an integer key|
 |![image][ref-e]:`getPiston`(![image][ref-s],![image][ref-n])|![image][ref-n]|Returns the piston bearing timing by a string key|
@@ -11,12 +16,7 @@
 |![image][ref-e]:`getPistonAxis`(![image][ref-n])|![image][ref-v]|Returns the shaft rotation axis by an integer key|
 |![image][ref-e]:`getPistonAxis`(![image][ref-s])|![image][ref-v]|Returns the shaft rotation axis by a string key|
 |![image][ref-e]:`getPistonBase`(![image][ref-xxx])|![image][ref-e]|Returns the base prop entity using no arguments|
-|![image][ref-e]:`getPistonMark`(![image][ref-xxx])|![image][ref-v]|Returns the crankshaft mark vector local to the base entity with general mark and base|
-|![image][ref-e]:`getPistonMark`(![image][ref-xxx])|![image][ref-v]|Returns the crankshaft mark vector local to the base entity with general mark and base|
-|![image][ref-e]:`getPistonMark`(![image][ref-e])|![image][ref-v]|Returns the crankshaft mark vector local to the base entity with general base|
-|![image][ref-e]:`getPistonMark`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-v]|Returns the crankshaft mark vector local to the base entity with x, y and z numbers|
-|![image][ref-e]:`getPistonMark`(![image][ref-v])|![image][ref-v]|Returns the crankshaft mark vector local to the base entity with general mark|
-|![image][ref-e]:`getPistonMark`(![image][ref-v],![image][ref-e])|![image][ref-v]|Returns the crankshaft mark vector local to the base entity with no arguments|
+|![image][ref-e]:`getPistonMark`(![image][ref-xxx])|![image][ref-v]|Returns the base prop general rotation mark local vector using no arguments|
 |![image][ref-e]:`getPistonMax`(![image][ref-n])|![image][ref-n]|Returns the piston number highest point parameter by an integer key|
 |![image][ref-e]:`getPistonMax`(![image][ref-s])|![image][ref-n]|Returns the piston number highest point parameter by a string key|
 |![image][ref-e]:`getPistonMaxX`(![image][ref-n])|![image][ref-v]|Returns the piston vector highest point parameter by an integer key|
