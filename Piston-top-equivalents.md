@@ -3,7 +3,7 @@ For example, the Expression2 snippets below are equivalent and are also presente
 
 ### When using bearing data as a number ![][ref-n]
 
-##### Sign timing (`1`) `Mode = 1`
+#### Sign timing (`1`) `Mode = 1`
 Initialization:  
 ```lua
 Shaft:setPistonSign(1, 55.306)
@@ -16,7 +16,7 @@ Shaft:getPiston(2, BER)
 Shaft:getPiston(N, BER)
 ```
 
-##### Wave timing (`10`) `Mode = 2`
+#### Wave timing (`10`) `Mode = 2`
 Initialization:  
 ```lua
 Shaft:setPistonWave(1, 55.306)
@@ -29,7 +29,7 @@ Shaft:getPiston(2, BER)
 Shaft:getPiston(N, BER)
 ```
 
-##### Symmetrical triangular ramp timing (`3`) `Mode = 5`
+#### Symmetrical triangular ramp timing (`3`) `Mode = 5`
 Initialization:  
 ```lua
 Shaft:setPistonRamp(1, 55.306)
@@ -44,7 +44,7 @@ BER = Chip:bearing(GPS)
 
 ### When using bearing data as a vector ![][ref-v]
 
-##### Cross product sign timing (`6`) `Mode = 4`
+#### Cross product sign timing (`6`) `Mode = 4`
 Initialization:  
 ```lua
 Shaft = entity()
@@ -61,7 +61,7 @@ Shaft:getPiston(2, BER)
 Shaft:getPiston(N, BER)
 ```
 
-##### Cross product wave timing (`5`) `Mode = 3`
+#### Cross product wave timing (`5`) `Mode = 3`
 Initialization:  
 ```lua
 Shaft = entity()
