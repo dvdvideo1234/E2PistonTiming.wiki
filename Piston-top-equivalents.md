@@ -1,41 +1,83 @@
 ### Description
-For example, the Expression2 snippets below are equivalent and are also presented [how they are used in E2 `Chip` here](https://github.com/dvdvideo1234/E2PistonTiming/blob/master/data/Expression2/equivalent.txt) with a top piston configuration of `55.306` degrees as a number and vector. The value of `VBER` is actually the same angle but represented as a local vector relative to the crankshaft. The value `Base` is the base prop of your engine that your crankshaft is axised to and `Chip` is the entity based to which the bearing is calculated. Whatever bearing data type you prefer to represent the bearing either number or vector it is due to a way of preference. The piston configuration properties are described below with a tutorial on how to create a piston, define bearing and use it as needed. The execution speed scaled `1..10`:
+For example, the Expression2 snippets below are equivalent and are also presented [how they are used in E2 `Chip` here][ref-e2-equ] with a top piston configuration of `55.306` degrees as a number ![][ref-n] and vector ![][ref-v]. The value of `Shaft:cnvPistonMark()` as `VBER` is actually the same angle but represented as a local vector relative to the crankshaft, which is later converted to one relative to the `Base` entity for efficiency ( Otherwise all the top piston vectors must be converted to the `Shaft` or all to be converted to world-space rather than local ). The value `Base` is the base prop of your engine that your crankshaft is constrained to via an axis and `Shaft` is the entity based on which the bearing is calculated. Whatever bearing data type you prefer to represent the bearing either number or vector it is due to a way of preference. The piston configuration properties are described below with a tutorial on how to create a piston, define bearing and use it as needed. The execution speed scaled `1..10`:
 
-### When using bearing data as a number ![](https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png)
-#### Sign timing (1)
-Initialization:  
-`Shaft:setPistonSign(1, 55.306)`  
-Usage:  
-`BER = Chip:bearing(GPS)`  
-`Shaft:getPiston(1, BER)`  
+### When using bearing data as a number ![][ref-n]
 
-#### Wave timing (10)
+##### Sign timing (`1`) `Mode = 1`
 Initialization:  
-`Shaft:setPistonWave(1, 55.306)`  
+```lua
+Shaft:setPistonSign(1, 55.306)
+```
 Usage:  
-`BER = Chip:bearing(GPS)`  
-`Shaft:getPiston(1, BER)`  
+```lua
+BER = Chip:bearing(GPS)
+Shaft:getPiston(1, BER)
+Shaft:getPiston(2, BER)
+Shaft:getPiston(N, BER)
+```
 
-#### Symmetrical triangular ramp timing (3)
+##### Wave timing (`10`) `Mode = 2`
 Initialization:  
-`Shaft:setPistonRamp(1, 55.306)`  
+```lua
+Shaft:setPistonWave(1, 55.306)
+lua
 Usage:  
-`BER = Chip:bearing(GPS)`  
-`Shaft:getPiston(1, BER)`  
+```lua
+BER = Chip:bearing(GPS)
+Shaft:getPiston(1, BER)
+Shaft:getPiston(2, BER)
+Shaft:getPiston(N, BER)
+```
 
-### When using bearing data as a vector ![](https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-v.png)
-#### Cross product sign timing (6)
+##### Symmetrical triangular ramp timing (`3`) `Mode = 5`
 Initialization:  
-`VBER = vec(0.601048110939,-0.79921284295,0)`
-`Shaft:setPistonSignX(1,vec(-1,0,0),vec(0,1,0),Base)`  
+```lua
+Shaft:setPistonRamp(1, 55.306)
+```
 Usage:  
-`BER = VBER:rotate(Shaft:angles())`  
-`Shaft:getPiston(1, BER)`  
+```lua
+BER = Chip:bearing(GPS)
+`Shaft:getPiston(1, BER)
+`Shaft:getPiston(2, BER)
+`Shaft:getPiston(N, BER)
+```
 
-#### Cross product wave timing (5)
+### When using bearing data as a vector ![][ref-v]
+
+##### Cross product sign timing (`6`) `Mode = 4`
 Initialization:  
-`VBER = vec(0.601048110939,-0.79921284295,0)`  
-`Shaft:setPistonWaveX(1,vec(-1,0,0),vec(0,1,0),Base)`  
+```lua
+Shaft = entity()
+Base = Shaft:isConstrainedTo("axis")
+Base:setPistonBase()
+Base:setPistonAxis(0.601048110939, -0.79921284295, 0)
+Shaft:setPistonSignX(1, VBER)
+``` 
 Usage:  
-`BER = VBER:rotate(Shaft:angles())`  
-`Shaft:getPiston(1, BER)`  
+```lua
+BER = Shaft:cnvPistonMark()
+Shaft:getPiston(1, BER)
+Shaft:getPiston(2, BER)
+Shaft:getPiston(N, BER)
+```
+
+##### Cross product wave timing (`5`) `Mode = 3`
+Initialization:  
+```lua
+Shaft = entity()
+Base = Shaft:isConstrainedTo("axis")
+Base:setPistonBase()
+Base:setPistonAxis(0.601048110939, -0.79921284295, 0)
+Shaft:setPistonSignX(1, VBER)
+```
+Usage:  
+```lua
+BER = Shaft:cnvPistonMark()
+Shaft:getPiston(1, BER)
+Shaft:getPiston(2, BER)
+Shaft:getPiston(N, BER)
+```
+
+[ref-e2-equ]: https://github.com/dvdvideo1234/E2PistonTiming/blob/master/data/Expression2/equivalent.txt
+[ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png
+[ref-v]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-v.png 
