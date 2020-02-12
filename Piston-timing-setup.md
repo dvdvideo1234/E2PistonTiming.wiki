@@ -29,9 +29,9 @@ This piston mode works kinda like a [sine][ref-sine] but uses [triangilar][ref-t
 ```
 Shaft:setPistonRamp(<key>, <angle_top>)
 ```
-If you wonder how the piston forces are calculated and what laws and functions they use, you can see below where the pushing piston is defined as `+1` and the pulling piston with `-1` in general. This is done so every piston initialization must rotate the crankshaft in the same direction. Take a look at the diagram below ( I know [I suck at this][ref-d] :D ):
-![img-diagram][ref-g]
+If you wonder how the piston forces are calculated and what laws and functions they use, you can take a look at [this demo][ref-demo] or see [this image][ref-g] ( I know [I suck at this][ref-d] :D ) where the pushing piston is defined as `+1` and the pulling piston with `-1` in general. This is done so every piston initialization must rotate the crankshaft in the same direction.
 
+[ref-demo]: https://github.com/pkulchenko/ZeroBraneEduPack/blob/master/control-samples/piston.lua
 [ref-yt-referse]: https://youtu.be/_J7DAFFSeQM?t=5m6s
 [ref-piston]: https://en.wikipedia.org/wiki/Piston
 [ref-timing]: https://en.wikipedia.org/wiki/Ignition_timing
