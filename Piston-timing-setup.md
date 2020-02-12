@@ -7,15 +7,15 @@ It is always nice if your engine crankshaft is the actual [Expression2][ref-e2] 
 **If you use the bearing from the piston's nearest point then its rotation [becomes reversed][ref-yt-referse]**
 
 When you want to use the internal piston functionality, the first thing you must do is attach a piston to the [entity][ref-entity], which your pistons are roped to. You must use the piston's starting angle, which can be provided by your shaft bearing relative to the wire [GPS][ref-gps]. The angle format used is `0/180/-180/0` Rotate the crankshaft so that the piston you are timing goes to the position where its distance to the crankshaft is the longest. Save the angle that the [E2][ref-e2] [GPS][ref-gps] [bearing][ref-bearing] provides. Let's say the value is `45` degrees, so to attach a piston you must use a key and the starting angle above. There are a bunch of options for the piston force function. The first one is a sign function so you can call:
+```lua
+<entity_shaft>:setPistonSign(<key>, <angle_top>)
 ```
-Shaft:setPistonSign(<key>, <angle_top>)
-```
-Where `<key>` is the key that stores the piston information it can be either string ![image][ref-s] or a number ![image][ref-n]. The second argument `<angle_top>` represents ( `45` in the example: `Shaft:setPistonSign("Red", 45)` ) the [bearing amount][ref-bearing] which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point ). If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. The option calculates the [`sin()`][ref-sine] function internally so it might be slower:
-```
-Shaft:setPistonWave(<key>, <angle_top>)
+Where `<entity_shaft>` is the entity reference to the engine crankshaft and `<key>` is the key that stores the piston information that can be either string ![image][ref-s] or a number ![image][ref-n]. The second argument `<angle_top>` represents ( `45` in the example: `Shaft:setPistonSign("Red", 45)` ) the [bearing amount][ref-bearing] which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point ). If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. The option calculates the [`sin()`][ref-sine] function internally so it might be slower:
+```lua
+<entity_shaft>:setPistonWave(<key>, <angle_top>)
 ```
 The third and fourth options are using vector [cross-product][ref-cross] [timings][ref-timing] for the [pistons][ref-piston] if you wish to use it then you must call:
-```
+```lua
 <entity_base>:setPistonBase()
 <entity_base>:setPistonAxis(<vector_axis>)
 <entity_shaft>:setPistonWaveX(<key>, <vector_top>)
@@ -26,8 +26,8 @@ For obtaining a [sign][ref-sign] output, initialize the piston as `setPistonSign
 
 If you want to obtain a [ramp][ref-ramp] piston signal, you must use the following.
 This piston mode works kinda like a [sine][ref-sine] but uses [triangilar][ref-tri] control signal instead where the maximum module is achieved at `+90/-90` degrees relative to the highest piston point and a minimum at `+180/-180/0` degrees.
-```
-Shaft:setPistonRamp(<key>, <angle_top>)
+```lua
+<entity_shaft>:setPistonRamp(<key>, <angle_top>)
 ```
 If you wonder how the piston forces are calculated and what laws and functions they use, you can take a look at [this demo][ref-demo] or see [this image][ref-g] ( I know [I suck at this][ref-d] :D ) where the pushing piston is defined as `+1` and the pulling piston with `-1` in general. This is done so every piston initialization must rotate the crankshaft in the same direction.
 
