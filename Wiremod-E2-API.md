@@ -46,6 +46,7 @@
 |![image][ref-e]:`setPistonAxis`(![image][ref-r])|![image][ref-e]|Stores the base prop axis local vector using an array|
 |![image][ref-e]:`setPistonAxis`(![image][ref-v])|![image][ref-e]|Stores the base prop axis local vector using a vector|
 |![image][ref-e]:`setPistonAxis`(![image][ref-xv2])|![image][ref-e]|Stores the base prop axis local vector using a `2D` vector|
+|![image][ref-e]:`setPistonBase`(![image][ref-xxx])|![image][ref-e]|Stores the base prop entity using no arguments|
 |![image][ref-e]:`setPistonBase`(![image][ref-e])|![image][ref-e]|Stores the base prop entity using an entity|
 |![image][ref-e]:`setPistonMark`(![image][ref-n])|![image][ref-e]|Stores the base prop general rotation mark local vector using x as number|
 |![image][ref-e]:`setPistonMark`(![image][ref-n],![image][ref-n])|![image][ref-e]|Stores the base prop general rotation mark local vector using x and y as numbers|
