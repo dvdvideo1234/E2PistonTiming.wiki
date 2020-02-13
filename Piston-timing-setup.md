@@ -18,9 +18,10 @@ The third and fourth options are using vector [cross-product][ref-cross] [timing
 ```lua
 <entity_base>:setPistonBase()
 <entity_base>:setPistonAxis(<vector_axis>)
+<entity_base>:setPistonMark(<vector_mark>)
 <entity_shaft>:setPistonWaveX(<key>, <vector_top>)
 ```
-By entering the first two lines, you store the process parameters `<entity_base>` and `<vector_axis>` globally for the given E2 chip. The `<key>` parameter you know what it does ( as described above ) and will not be explained further. The `<vector_top>` is the vector equivalent of above API's `<angle_top>` is local vector relative to the entity `<entity_base>`, which points to the top direction of the piston stores as a vector local to `<entity_base>`. The `<entity_base>` is the base prop you have been using for constraining everything to ( e.g. sliders, ball-sockets, axes, but **NO** ropes ) a.k.a. the engine main prop. The `<vector_axis>` parameter is the local axis that the cross product must be compared with. The parameter `<entity_shaft>` is the engine crankshaft entity e.g. the one that pistons rotate by going up and down. This result in a [waveform][ref-sine] output like the one below:
+By entering the first three lines, you store the process parameters `<entity_base>`, `<vector_mark>` and `<vector_axis>` globally for the given E2 chip. The `<key>` parameter you know what it does ( as described above ) and will not be explained further. The `<vector_top>` is the vector equivalent of above API's `<angle_top>` is local vector relative to the entity `<entity_base>`, which points to the top direction of the piston stores as a vector local to `<entity_base>`. The `<entity_base>` is the base prop you have been using for constraining everything to ( e.g. sliders, ball-sockets, axes, but **NO** ropes ) a.k.a. the engine main prop. The `<vector_axis>` parameter is the local axis that the cross product must be compared with. The parameter `<entity_shaft>` is the engine crankshaft entity e.g. the one that pistons rotate by going up and down. This result in a [waveform][ref-sine] output like the one below:
 ![img-cross][ref-cross]  
 For obtaining a [sign][ref-sign] output, initialize the piston as `setPistonSignX`. By doing that you are forcing the API to use a sign function on the dot product result between the cross product and the local axis.
 
