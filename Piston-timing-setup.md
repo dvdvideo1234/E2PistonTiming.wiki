@@ -1,3 +1,5 @@
+### About making engines
+
 It is always nice if your engine crankshaft is the actual [Expression2][ref-e2] chip, so you will have internal parameterization for calculating the pistons control angle directions, rather than dedicated props which do the exact thing like a line of [Expression2][ref-e2] code does. A good example of that is replacing the [GPS][ref-gps] of the piston with a local offset vector relative to the engine's base entity:
 
 [![](http://img.youtube.com/vi/lRTNCEyE-Bk/1.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
@@ -6,14 +8,20 @@ It is always nice if your engine crankshaft is the actual [Expression2][ref-e2] 
 
 **If you use the bearing from the piston's nearest point then its rotation [becomes reversed][ref-yt-referse]**
 
+### Sign timed piston `[1]`
 When you want to use the internal piston functionality, the first thing you must do is attach a piston to the [entity][ref-entity], which your pistons are roped to. You must use the piston's starting angle, which can be provided by your shaft bearing relative to the wire [GPS][ref-gps]. The angle format used is `0/180/-180/0` Rotate the crankshaft so that the piston you are timing goes to the position where its distance to the crankshaft is the longest. Save the angle that the [E2][ref-e2] [GPS][ref-gps] [bearing][ref-bearing] provides. Let's say the value is `45` degrees, so to attach a piston you must use a key and the starting angle above. There are a bunch of options for the piston force function. The first one is a sign function so you can call:
 ```lua
 <entity_shaft>:setPistonSign(<key>, <angle_top>)
 ```
-Where `<entity_shaft>` is the entity reference to the engine crankshaft and `<key>` is the key that stores the piston information that can be either string ![image][ref-s] or a number ![image][ref-n]. The second argument `<angle_top>` represents ( `45` in the example: `Shaft:setPistonSign("Red", 45)` ) the [bearing amount][ref-bearing] which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point ). If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. The option calculates the [`sin()`][ref-sine] function internally so it might be slower:
+Where `<entity_shaft>` is the entity reference to the engine crankshaft and `<key>` is the key that stores the piston information that can be either string ![image][ref-s] or a number ![image][ref-n]. The second argument `<angle_top>` represents ( `45` in the example: `Shaft:setPistonSign("Red", 45)` ) the [bearing amount][ref-bearing] which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point )
+
+### Sine wave timed piston `[2]`
+If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. The option calculates the [`sin()`][ref-sine] function internally so it might be slower:
 ```lua
 <entity_shaft>:setPistonWave(<key>, <angle_top>)
 ```
+
+### Cross-product timed piston `[3]`
 The third and fourth options are using vector [cross-product][ref-cross] [timings][ref-timing] for the [pistons][ref-piston] if you wish to use it then you must call:
 ```lua
 <entity_base>:setPistonBase()
@@ -22,15 +30,18 @@ The third and fourth options are using vector [cross-product][ref-cross] [timing
 <entity_shaft>:setPistonWaveX(<key>, <vector_top>)
 ```
 By entering the first three lines, you store the process parameters `<entity_base>`, `<vector_mark>` and `<vector_axis>` globally for the given E2 chip. The `<key>` parameter you know what it does ( as described above ) and will not be explained further. The `<vector_top>` is the vector equivalent of above API's `<angle_top>` is local vector relative to the entity `<entity_base>`, which points to the top direction of the piston stores as a vector local to `<entity_base>`. The `<entity_base>` is the base prop you have been using for constraining everything to ( e.g. sliders, ball-sockets, axes, but **NO** ropes ) a.k.a. the engine main prop. The `<vector_axis>` parameter is the local axis that the cross product must be compared with. The parameter `<entity_shaft>` is the engine crankshaft entity e.g. the one that pistons rotate by going up and down. This result in a [waveform][ref-sine] output like the one below:
-![img-cross][ref-cross]  
+![img-cross][ref-cross]
+
+### Cross-product sign timed piston `[4]`
 For obtaining a [sign][ref-sign] output, initialize the piston as `setPistonSignX`. By doing that you are forcing the API to use a sign function on the dot product result between the cross product and the local axis.
 
+### Ramp timed piston `[5]`
 If you want to obtain a [ramp][ref-ramp] piston signal, you must use the following.
 This piston mode works kinda like a [sine][ref-sine] but uses [triangilar][ref-tri] control signal instead where the maximum module is achieved at `+90/-90` degrees relative to the highest piston point and a minimum at `+180/-180/0` degrees.
 ```lua
 <entity_shaft>:setPistonRamp(<key>, <angle_top>)
 ```
-If you wonder how the piston forces are calculated and what laws and functions they use, you can take a look at [this demo][ref-demo] or see [this image][ref-g] ( I know [I suck at this][ref-d] :D ) where the pushing piston is defined as `+1` and the pulling piston with `-1` in general. This is done so every piston initialization must rotate the crankshaft in the same direction.
+If you wonder how the piston forces are calculated and what laws and functions they use, you can take a look at [this demo][ref-demo] or see [this image][ref-g] ( I know [I suck at this][ref-d] :D ) where the `pushing` piston is defined as `+1`, the `pulling` piston with `-1` and the `peaks`/`valleys` being encoded with `0` in general. This is done so every piston initialization must rotate the crankshaft in the same direction and no force is being applied when the piston is in the top or bottom position. For the non-sign related function, the maximum force is obtained at `+90` and `-90` degrees relative to the top marker origin.
 
 [ref-demo]: https://github.com/pkulchenko/ZeroBraneEduPack/blob/master/control-samples/piston.lua
 [ref-yt-referse]: https://youtu.be/_J7DAFFSeQM?t=5m6s
