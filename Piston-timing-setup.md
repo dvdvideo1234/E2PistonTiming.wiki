@@ -55,7 +55,7 @@ If you wonder how the piston forces are calculated and what laws and functions t
 [ref-tri]: https://en.wikipedia.org/wiki/Triangle_wave
 [ref-ramp]: https://en.wikipedia.org/wiki/Ramp_function
 [ref-sine]: https://en.wikipedia.org/wiki/Sine
-[ref-cross]: https://upload.wikimedia.org/wikipedia/commons/6/6e/Cross_product.gif
+[ref-cross]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/cross-product.gif
 [ref-d]: https://en.wikipedia.org/wiki/Drawing
 [ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png
 [ref-s]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-s.png
