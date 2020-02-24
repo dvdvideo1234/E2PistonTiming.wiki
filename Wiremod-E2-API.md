@@ -29,14 +29,14 @@
 |![image][ref-e]:`isPistonRamp`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) mode by a string key|
 |![image][ref-e]:`isPistonSign`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by an integer key|
 |![image][ref-e]:`isPistonSign`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by a string key|
-|![image][ref-e]:`isPistonSignX`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in cross-product [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by an integer key|
-|![image][ref-e]:`isPistonSignX`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in cross-product [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by a string key|
+|![image][ref-e]:`isPistonSignX`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`cross product`](https://en.wikipedia.org/wiki/Cross_product) [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by an integer key|
+|![image][ref-e]:`isPistonSignX`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`cross product`](https://en.wikipedia.org/wiki/Cross_product) [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by a string key|
 |![image][ref-e]:`isPistonTroc`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`trochoid`](https://en.wikipedia.org/wiki/Trochoid) mode by an integer key|
 |![image][ref-e]:`isPistonTroc`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`trochoid`](https://en.wikipedia.org/wiki/Trochoid) mode by a string key|
 |![image][ref-e]:`isPistonWave`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`wave`](https://en.wikipedia.org/wiki/Sine) mode by an integer key|
 |![image][ref-e]:`isPistonWave`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`wave`](https://en.wikipedia.org/wiki/Sine) mode by a string key|
-|![image][ref-e]:`isPistonWaveX`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in cross-product [`wave`](https://en.wikipedia.org/wiki/Sine) mode by an integer key|
-|![image][ref-e]:`isPistonWaveX`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in cross-product [`wave`](https://en.wikipedia.org/wiki/Sine) mode by a string key|
+|![image][ref-e]:`isPistonWaveX`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`cross product`](https://en.wikipedia.org/wiki/Cross_product) [`wave`](https://en.wikipedia.org/wiki/Sine) mode by an integer key|
+|![image][ref-e]:`isPistonWaveX`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`cross product`](https://en.wikipedia.org/wiki/Cross_product) [`wave`](https://en.wikipedia.org/wiki/Sine) mode by a string key|
 |![image][ref-e]:`remPiston`(![image][ref-n])|![image][ref-e]|Removes the piston by an integer key|
 |![image][ref-e]:`remPiston`(![image][ref-s])|![image][ref-e]|Removes the piston by a string key|
 |![image][ref-e]:`resPistonAxis`(![image][ref-xxx])|![image][ref-e]|Clears the base prop axis local vector using no arguments|
