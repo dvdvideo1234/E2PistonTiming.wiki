@@ -29,12 +29,14 @@
 |![image][ref-e]:`isPistonRamp`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) mode by a string key|
 |![image][ref-e]:`isPistonSign`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by an integer key|
 |![image][ref-e]:`isPistonSign`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by a string key|
-|![image][ref-e]:`isPistonSignX`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in cross-product [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by an integer key|
-|![image][ref-e]:`isPistonSignX`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in cross-product [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by a string key|
+|![image][ref-e]:`isPistonSignX`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by an integer key|
+|![image][ref-e]:`isPistonSignX`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by a string key|
+|![image][ref-e]:`isPistonTroc`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in trochoid mode by an integer key|
+|![image][ref-e]:`isPistonTroc`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in trochoid mode by a string key|
 |![image][ref-e]:`isPistonWave`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`wave`](https://en.wikipedia.org/wiki/Sine) mode by an integer key|
 |![image][ref-e]:`isPistonWave`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`wave`](https://en.wikipedia.org/wiki/Sine) mode by a string key|
-|![image][ref-e]:`isPistonWaveX`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) wave mode by an integer key|
-|![image][ref-e]:`isPistonWaveX`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) wave mode by a string key|
+|![image][ref-e]:`isPistonWaveX`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) [`wave`](https://en.wikipedia.org/wiki/Sine) mode by an integer key|
+|![image][ref-e]:`isPistonWaveX`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) [`wave`](https://en.wikipedia.org/wiki/Sine) mode by a string key|
 |![image][ref-e]:`remPiston`(![image][ref-n])|![image][ref-e]|Removes the piston by an integer key|
 |![image][ref-e]:`remPiston`(![image][ref-s])|![image][ref-e]|Removes the piston by a string key|
 |![image][ref-e]:`resPistonAxis`(![image][ref-xxx])|![image][ref-e]|Clears the base prop axis local vector using no arguments|
@@ -58,16 +60,18 @@
 |![image][ref-e]:`setPistonRamp`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:`setPistonSign`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a [`sign`](https://en.wikipedia.org/wiki/Sign_function) timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonSign`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a [`sign`](https://en.wikipedia.org/wiki/Sign_function) timed piston by a string key and highest point angle in degrees|
-|![image][ref-e]:`setPistonSignX`(![image][ref-n],![image][ref-v])|![image][ref-e]|Creates a cross-product timed piston with [`sign`](https://en.wikipedia.org/wiki/Sign_function) output by an integer key and highest point local vector|
-|![image][ref-e]:`setPistonSignX`(![image][ref-n],![image][ref-v],![image][ref-v])|![image][ref-e]|Creates a cross-product timed piston with [`sign`](https://en.wikipedia.org/wiki/Sign_function) output by an integer key and highest point local vector|
-|![image][ref-e]:`setPistonSignX`(![image][ref-s],![image][ref-v])|![image][ref-e]|Creates a cross-product timed piston with [`sign`](https://en.wikipedia.org/wiki/Sign_function) output by a string key and highest point local vector|
-|![image][ref-e]:`setPistonSignX`(![image][ref-s],![image][ref-v],![image][ref-v])|![image][ref-e]|Creates a cross-product timed piston with [`sign`](https://en.wikipedia.org/wiki/Sign_function) output by a string key and highest point local vector|
+|![image][ref-e]:`setPistonSignX`(![image][ref-n],![image][ref-v])|![image][ref-e]|Creates a [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with [`sign`](https://en.wikipedia.org/wiki/Sign_function) output by an integer key and highest point local vector|
+|![image][ref-e]:`setPistonSignX`(![image][ref-n],![image][ref-v],![image][ref-v])|![image][ref-e]|Creates a [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with [`sign`](https://en.wikipedia.org/wiki/Sign_function) output by an integer key and highest point local vector|
+|![image][ref-e]:`setPistonSignX`(![image][ref-s],![image][ref-v])|![image][ref-e]|Creates a [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with [`sign`](https://en.wikipedia.org/wiki/Sign_function) output by a string key and highest point local vector|
+|![image][ref-e]:`setPistonSignX`(![image][ref-s],![image][ref-v],![image][ref-v])|![image][ref-e]|Creates a [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with [`sign`](https://en.wikipedia.org/wiki/Sign_function) output by a string key and highest point local vector|
+|![image][ref-e]:`setPistonTroc`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a trochoid timed piston by an integer key and highest point angle in degrees|
+|![image][ref-e]:`setPistonTroc`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a trochoid timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:`setPistonWave`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a [`wave`](https://en.wikipedia.org/wiki/Sine) timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonWave`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a [`wave`](https://en.wikipedia.org/wiki/Sine) timed piston by a string key and highest point angle in degrees|
-|![image][ref-e]:`setPistonWaveX`(![image][ref-n],![image][ref-v])|![image][ref-e]|Creates a [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with wave output by an integer key and highest point local vector|
-|![image][ref-e]:`setPistonWaveX`(![image][ref-n],![image][ref-v],![image][ref-v])|![image][ref-e]|Creates a [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with wave output by an integer key and highest point local vector|
-|![image][ref-e]:`setPistonWaveX`(![image][ref-s],![image][ref-v])|![image][ref-e]|Creates a [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with wave output by a string key and highest point local vector|
-|![image][ref-e]:`setPistonWaveX`(![image][ref-s],![image][ref-v],![image][ref-v])|![image][ref-e]|Creates a [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with wave output by a string key and highest point local vector|
+|![image][ref-e]:`setPistonWaveX`(![image][ref-n],![image][ref-v])|![image][ref-e]|Creates a [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with [`wave`](https://en.wikipedia.org/wiki/Sine) output by an integer key and highest point local vector|
+|![image][ref-e]:`setPistonWaveX`(![image][ref-n],![image][ref-v],![image][ref-v])|![image][ref-e]|Creates a [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with [`wave`](https://en.wikipedia.org/wiki/Sine) output by an integer key and highest point local vector|
+|![image][ref-e]:`setPistonWaveX`(![image][ref-s],![image][ref-v])|![image][ref-e]|Creates a [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with [`wave`](https://en.wikipedia.org/wiki/Sine) output by a string key and highest point local vector|
+|![image][ref-e]:`setPistonWaveX`(![image][ref-s],![image][ref-v],![image][ref-v])|![image][ref-e]|Creates a [`cross-product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with [`wave`](https://en.wikipedia.org/wiki/Sine) output by a string key and highest point local vector|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
