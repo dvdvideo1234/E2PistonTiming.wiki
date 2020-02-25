@@ -53,10 +53,11 @@ You can use this operation mode to obtain a square root [trochoid-like][ref-root
 <entity_shaft>:setPistonRoot(<key>, <angle_top>)
 ```
 
-### Trochoid timed piston `[8]`
-You can use this operation mode to obtain a square root [trochoid-like][ref-root] output signal
+### Exponential coefficient timed piston `[8]`. Defaut is `N = 10`
+You can use this operation mode to obtain an [exponential][ref-expo] output signal, where for different N you will have different output signal function. The exponential coefficient `N` is bind to the value `<exp_coef>`:
 ```lua
 <entity_shaft>:setPistonExpo(<key>, <angle_top>)
+<entity_shaft>:setPistonExpo(<key>, <angle_top>, <exp_coef>)
 ```
 
 ### Calculation of the forces
@@ -67,6 +68,10 @@ All the piston modes can be seen in the chart below, where piston internal signa
 Sign ![img][ref-BLUE], sine-wave ![img][ref-RED], triangular ![img][ref-GREEN], circle ![img][ref-CYAN], root ![img][ref-MAGEN] and exponential ![img][ref-YELLOW]
 ![image][ref-modes]
 
+### How does the exponential coefficient affects the output signal
+This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [ramp][ref-ramp] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for `0`, so does [ramp][ref-ramp]. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
+![image][ref-coefs]
+
 [ref-RED]: https://via.placeholder.com/15x15.png/ff0000/000000?text=RED
 [ref-GREEN]: https://via.placeholder.com/15x15.png/00ff00/000000?text=GREEN
 [ref-BLUE]: https://via.placeholder.com/15x15.png/0000ff/000000?text=BLUE
@@ -74,6 +79,8 @@ Sign ![img][ref-BLUE], sine-wave ![img][ref-RED], triangular ![img][ref-GREEN], 
 [ref-CYAN]: https://via.placeholder.com/15x15.png/00ffff/000000?text=CYAN
 [ref-MAGEN]: https://via.placeholder.com/15x15.png/ff00ff/000000?text=MAGEN
 [ref-modes]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/all_modes.PNG
+[ref-coefs]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/exponential_coefficient.PNG
+[ref-expo]: https://en.wikipedia.org/wiki/Exponentiation
 [ref-root]: https://en.wikipedia.org/wiki/Square_root
 [ref-troc]: https://en.wikipedia.org/wiki/Trochoid
 [ref-demo]: https://github.com/pkulchenko/ZeroBraneEduPack/blob/master/control-samples/piston.lua
