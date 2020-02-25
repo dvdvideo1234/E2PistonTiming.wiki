@@ -41,8 +41,41 @@ This piston mode works kinda like a [sine][ref-sine] but uses [triangilar][ref-t
 ```lua
 <entity_shaft>:setPistonRamp(<key>, <angle_top>)
 ```
+### Trochoid timed piston `[6]`
+You can use this operating mode to obtain a half-circle [trochoid-like][ref-troc] output signal. In this mode, every period is positive half-circle in the positive half-period and so does the negative in the negative half-period.
+```lua
+<entity_shaft>:setPistonTroc(<key>, <angle_top>)
+```
+
+### Trochoid timed piston `[7]`
+You can use this operation mode to obtain a square root [trochoid-like][ref-root] output signal. This internally raises the ramp signal to the power of `0.5` calculating root more efficiently than calling `math.sqrt`:
+```lua
+<entity_shaft>:setPistonRoot(<key>, <angle_top>)
+```
+
+### Trochoid timed piston `[8]`
+You can use this operation mode to obtain a square root [trochoid-like][ref-root] output signal
+```lua
+<entity_shaft>:setPistonExpo(<key>, <angle_top>)
+```
+
+### Calculation of the forces
 If you wonder how the piston forces are calculated and what laws and functions they use, you can take a look at [this demo][ref-demo] or see [this image][ref-g] ( I know [I suck at this][ref-d] :D ) where the `pushing` piston is defined as `+1`, the `pulling` piston with `-1` and the `peaks`/`valleys` being encoded with `0` in general. This is done so every piston initialization must rotate the crankshaft in the same direction and no force is being applied when the piston is in the top or bottom position. For the non-sign related function, the maximum force is obtained at `+90` and `-90` degrees relative to the top marker origin.
 
+### Output signal chart
+All the piston modes can be seen in the chart below, where piston internal signals are situated.
+Sign ![img][ref-BLUE], sine-wave ![img][ref-RED], triangular ![img][ref-GREEN], circle ![img][ref-CYAN], root ![img][ref-MAGEN] and exponential ![img][ref-YELLOW]
+![image][ref-modes]
+
+[ref-RED]: https://via.placeholder.com/15x15.png/ff0000/000000?text=RED
+[ref-GREEN]: https://via.placeholder.com/15x15.png/00ff00/000000?text=GREEN
+[ref-BLUE]: https://via.placeholder.com/15x15.png/0000ff/000000?text=BLUE
+[ref-YELLOW]: https://via.placeholder.com/15x15.png/ffff00/000000?text=YELLOW
+[ref-CYAN]: https://via.placeholder.com/15x15.png/00ffff/000000?text=CYAN
+[ref-MAGEN]: https://via.placeholder.com/15x15.png/ff00ff/000000?text=MAGEN
+[ref-modes]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/all_modes.PNG
+[ref-root]: https://en.wikipedia.org/wiki/Square_root
+[ref-troc]: https://en.wikipedia.org/wiki/Trochoid
 [ref-demo]: https://github.com/pkulchenko/ZeroBraneEduPack/blob/master/control-samples/piston.lua
 [ref-yt-referse]: https://youtu.be/_J7DAFFSeQM?t=5m6s
 [ref-piston]: https://en.wikipedia.org/wiki/Piston
