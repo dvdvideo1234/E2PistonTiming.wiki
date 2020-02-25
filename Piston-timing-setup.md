@@ -13,7 +13,7 @@ When you want to use the internal piston functionality, the first thing you must
 ```lua
 <entity_shaft>:setPistonSign(<key>, <angle_top>)
 ```
-Where `<entity_shaft>` is the entity reference to the engine crankshaft and `<key>` is the key that stores the piston information that can be either string ![image][ref-s] or a number ![image][ref-n]. The second argument `<angle_top>` represents ( `45` in the example: `Shaft:setPistonSign("Red", 45)` ) the [bearing amount][ref-bearing] which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point )
+Where `<entity_shaft>` is the entity reference to the engine crankshaft and `<key>` is the key that stores the piston information that can be either `string` ![image][ref-s] or a `number` ![image][ref-n]. The second argument `<angle_top>` represents ( `45` in the example: `Shaft:setPistonSign("Red", 45)` ) the [bearing amount][ref-bearing] which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point )
 
 ### Sine wave timed piston `[2]`
 If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. The option calculates the [`sin()`][ref-sine] function internally so it might be slower:
@@ -69,7 +69,7 @@ Sign ![img][ref-BLUE], sine-wave ![img][ref-RED], triangular ![img][ref-GREEN], 
 ![image][ref-modes]
 
 ### How does the exponential coefficient affects the output signal
-This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [ramp][ref-ramp] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for `0`, so does [ramp][ref-ramp]. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
+This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [ramp][ref-ramp] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for numbers closer to `0`, so does [ramp][ref-ramp]. If the value becomes `0`, the output is zero, so make sure you pick the value correctly or just use the predefined initializer if you are not bother doing that. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
 ![image][ref-coefs]
 
 [ref-RED]: https://via.placeholder.com/15x15.png/ff0000/000000?text=RED
