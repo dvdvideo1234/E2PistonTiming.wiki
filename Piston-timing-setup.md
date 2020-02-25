@@ -54,7 +54,7 @@ You can use this operation mode to obtain a square root [square root][ref-root] 
 ```
 
 ### Exponential coefficient timed piston `[8]`. Defaut is `N = 10`
-You can use this operation mode to obtain an [exponential][ref-expo] output signal, where for different N you will have different output signal function. The exponential coefficient `N` is bind to the value `<exp_coef>`:
+You can use this operation mode to obtain an [exponential][ref-expo] output signal, where for different `N` you will have different output signal function. The exponential coefficient `N` is bind to the value `<exp_coef>`:
 ```lua
 <entity_shaft>:setPistonExpo(<key>, <angle_top>)
 <entity_shaft>:setPistonExpo(<key>, <angle_top>, <exp_coef>)
