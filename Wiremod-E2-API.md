@@ -27,12 +27,12 @@
 |![image][ref-e]:`getPistonMinX`(![image][ref-s])|![image][ref-v]|Returns the piston vector lowest point parameter by a string key|
 |![image][ref-e]:`getPistonTune`(![image][ref-n])|![image][ref-n]|Returns the piston tuning coefficient by an integer key|
 |![image][ref-e]:`getPistonTune`(![image][ref-s])|![image][ref-n]|Returns the piston tuning coefficient by a string key|
-|![image][ref-e]:`isPistonExpo`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in exponential mode by an integer key|
-|![image][ref-e]:`isPistonExpo`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in exponential mode by a string key|
+|![image][ref-e]:`isPistonExpo`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) mode by an integer key|
+|![image][ref-e]:`isPistonExpo`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) mode by a string key|
 |![image][ref-e]:`isPistonRamp`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) mode by an integer key|
 |![image][ref-e]:`isPistonRamp`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) mode by a string key|
-|![image][ref-e]:`isPistonRoot`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in square root mode by an integer key|
-|![image][ref-e]:`isPistonRoot`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in square root mode by a string key|
+|![image][ref-e]:`isPistonRoot`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`square root`](https://en.wikipedia.org/wiki/Square_root) mode by an integer key|
+|![image][ref-e]:`isPistonRoot`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`square root`](https://en.wikipedia.org/wiki/Square_root) mode by a string key|
 |![image][ref-e]:`isPistonSign`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by an integer key|
 |![image][ref-e]:`isPistonSign`(![image][ref-s])|![image][ref-n]|Returns a flag if the piston is in [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by a string key|
 |![image][ref-e]:`isPistonSignX`(![image][ref-n])|![image][ref-n]|Returns a flag if the piston is in [`cross product`](https://en.wikipedia.org/wiki/Cross_product) [`sign`](https://en.wikipedia.org/wiki/Sign_function) mode by an integer key|
@@ -56,10 +56,10 @@
 |![image][ref-e]:`setPistonAxis`(![image][ref-xv2])|![image][ref-e]|Stores the base prop axis local vector using a `2D` vector|
 |![image][ref-e]:`setPistonBase`(![image][ref-xxx])|![image][ref-e]|Stores the base prop entity using no arguments|
 |![image][ref-e]:`setPistonBase`(![image][ref-e])|![image][ref-e]|Stores the base prop entity using an entity|
-|![image][ref-e]:`setPistonExpo`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a exponential default coefficient timed piston by an integer key and highest point angle in degrees|
-|![image][ref-e]:`setPistonExpo`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a exponential tuning coefficient timed piston by an integer key and highest point angle in degrees|
-|![image][ref-e]:`setPistonExpo`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a exponential default coefficient timed piston by a string key and highest point angle in degrees|
-|![image][ref-e]:`setPistonExpo`(![image][ref-s],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a exponential tuning coefficient timed piston by a string key and highest point angle in degrees|
+|![image][ref-e]:`setPistonExpo`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) default coefficient timed piston by an integer key and highest point angle in degrees|
+|![image][ref-e]:`setPistonExpo`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning coefficient timed piston by an integer key and highest point angle in degrees|
+|![image][ref-e]:`setPistonExpo`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) default coefficient timed piston by a string key and highest point angle in degrees|
+|![image][ref-e]:`setPistonExpo`(![image][ref-s],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning coefficient timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:`setPistonMark`(![image][ref-n])|![image][ref-e]|Stores the base prop general rotation mark local vector using x as number|
 |![image][ref-e]:`setPistonMark`(![image][ref-n],![image][ref-n])|![image][ref-e]|Stores the base prop general rotation mark local vector using x and y as numbers|
 |![image][ref-e]:`setPistonMark`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Stores the base prop general rotation mark local vector using x, y and z numbers|
@@ -68,8 +68,8 @@
 |![image][ref-e]:`setPistonMark`(![image][ref-xv2])|![image][ref-e]|Stores the base prop general rotation mark local vector using `2D` vector|
 |![image][ref-e]:`setPistonRamp`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonRamp`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) timed piston by a string key and highest point angle in degrees|
-|![image][ref-e]:`setPistonRoot`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a square root timed piston by an integer key and highest point angle in degrees|
-|![image][ref-e]:`setPistonRoot`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a square root timed piston by a string key and highest point angle in degrees|
+|![image][ref-e]:`setPistonRoot`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a [`square root`](https://en.wikipedia.org/wiki/Square_root) timed piston by an integer key and highest point angle in degrees|
+|![image][ref-e]:`setPistonRoot`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a [`square root`](https://en.wikipedia.org/wiki/Square_root) timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:`setPistonSign`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates a [`sign`](https://en.wikipedia.org/wiki/Sign_function) timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonSign`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates a [`sign`](https://en.wikipedia.org/wiki/Sign_function) timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:`setPistonSignX`(![image][ref-n],![image][ref-v])|![image][ref-e]|Creates a [`cross product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with [`sign`](https://en.wikipedia.org/wiki/Sign_function) output by an integer key and highest point local vector|
