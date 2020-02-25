@@ -1,1 +1,1 @@
-Attention! Do not modify these wiki pages manually! They are automatically generated and will be overwritten in the next update!
+Attention! Do not modify these wiki pages manually! They are automatically generated and will be overwritten in the next update! I constantly develop this addon, so it will be better to just tell me if something is wrong via the issue system.
