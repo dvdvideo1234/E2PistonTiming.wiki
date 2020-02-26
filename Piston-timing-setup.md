@@ -48,7 +48,7 @@ You can use this operating mode to obtain a half-circle [trochoid-like][ref-troc
 ```
 
 ### Square root timed piston `[7]`
-You can use this operation mode to obtain a square root [square root][ref-root] output signal. This internally raises the ramp signal to the power of `0.5` calculating root more efficiently than calling `math.sqrt`:
+You can use this operation mode to obtain a [square root][ref-root] output signal. This internally raises the ramp signal to the power of `0.5` calculating root more efficiently than calling `math.sqrt`:
 ```lua
 <entity_shaft>:setPistonRoot(<key>, <angle_top>)
 ```
