@@ -53,10 +53,17 @@ You can use this operation mode to obtain a square root [square root][ref-root] 
 <entity_shaft>:setPistonRoot(<key>, <angle_top>)
 ```
 
-### Exponential coefficient timed piston `[8]`. Defaut is `N = 10`
-You can use this operation mode to obtain an [exponential][ref-expo] output signal, where for different `N` you will have different output signal function. The exponential coefficient `N` is bind to the value `<exp_coef>`. The initializer which misses this extra parameter defaults it to `N = 10` internally:
+### Exponential coefficient timed piston `[8]`. Defaut is `C = 10`
+You can use this operation mode to obtain an [exponential][ref-expo] output signal, where for different `C` you will have different output signal function. The exponential coefficient `C` is bind to the value `<exp_coef>`. The initializer which misses this extra parameter defaults it to `C = 10` internally:
 ```lua
+-- You can create a piston with coefficient C = 10
 <entity_shaft>:setPistonExpo(<key>, <angle_top>)
+
+-- You can use the global E2 coefficient ( default is C = 10 )
+<entity_shaft>:setPistonTune(<exp_coef>)
+<entity_shaft>:setPistonExpo(<key>, <angle_top>)
+
+-- You can create a piston with its coefficient 
 <entity_shaft>:setPistonExpo(<key>, <angle_top>, <exp_coef>)
 ```
 
@@ -65,11 +72,11 @@ If you wonder how the piston forces are calculated and what laws and functions t
 
 ### Output signal chart
 All the piston modes can be seen in the chart below, where piston internal signals are situated.
-Sign ![img][ref-BLUE], sine-wave ![img][ref-RED], triangular ![img][ref-GREEN], trochoid ![img][ref-CYAN], root ![img][ref-MAGEN] and exponential with default `N = 10` ![img][ref-YELLOW]
+Sign ![img][ref-BLUE], sine-wave ![img][ref-RED], triangular ![img][ref-GREEN], trochoid ![img][ref-CYAN], root ![img][ref-MAGEN] and exponential with default `C = 10` ![img][ref-YELLOW]
 ![image][ref-modes]
 
 ### How does the exponential coefficient affects the output signal
-This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [ramp][ref-ramp] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for numbers closer to `0`, so does [ramp][ref-ramp]. If the value becomes `0`, the output is zero, so make sure you pick the value correctly or just use the predefined initializer if you are not bother doing that. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
+This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [ramp][ref-ramp] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for numbers closer to `0`, so does [ramp][ref-ramp]. If the value becomes `0`, the output is zero, so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `C` ( def. `C = 10` ) is shown in the figure below:
 ![image][ref-coefs]
 
 [ref-RED]: https://via.placeholder.com/15x15.png/ff0000/000000?text=RED
