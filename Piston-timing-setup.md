@@ -37,7 +37,7 @@ For obtaining a [sign][ref-sign] output, initialize the piston as `setPistonSign
 
 ### Ramp timed piston `[5]`
 If you want to obtain a [ramp][ref-ramp] piston signal, you must use the following.
-This piston mode works kinda like a [sine][ref-sine] but uses [triangilar][ref-tri] control signal instead where the maximum module is achieved at `+90/-90` degrees relative to the highest piston point and a minimum at `+180/-180/0` degrees.
+This piston mode works kinda like a [sine][ref-sine] but uses [triangilar][ref-tri] control signal instead where the maximum absolute is achieved at `+90/-90` degrees relative to the highest piston point and a minimum at `+180/-180/0` degrees.
 ```lua
 <entity_shaft>:setPistonRamp(<key>, <angle_top>)
 ```
