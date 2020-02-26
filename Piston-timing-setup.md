@@ -16,7 +16,7 @@ When you want to use the internal piston functionality, the first thing you must
 Where `<entity_shaft>` is the entity reference to the engine crankshaft and `<key>` is the key that stores the piston information that can be either `string` ![image][ref-s] or a `number` ![image][ref-n]. The second argument `<angle_top>` represents ( `45` in the example: `Shaft:setPistonSign("Red", 45)` ) the [bearing amount][ref-bearing] which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point )
 
 ### Sine wave timed piston `[2]`
-If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. The option calculates the [`sin()`][ref-sine] function internally so it might be slower:
+If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. The option calculates the [`math.sin()`][ref-sine] function internally so it might be slower:
 ```lua
 <entity_shaft>:setPistonWave(<key>, <angle_top>)
 ```
@@ -48,7 +48,7 @@ You can use this operating mode to obtain a half-circle [trochoid-like][ref-troc
 ```
 
 ### Square root timed piston `[7]`
-You can use this operation mode to obtain a [square root][ref-root] output signal. This internally raises the ramp signal to the power of `0.5` calculating root more efficiently than calling `math.sqrt`:
+You can use this operation mode to obtain a [square root][ref-root] output signal. This internally raises the ramp signal to the power of `0.5` calculating root more efficiently than calling `math.sqrt()`:
 ```lua
 <entity_shaft>:setPistonRoot(<key>, <angle_top>)
 ```
