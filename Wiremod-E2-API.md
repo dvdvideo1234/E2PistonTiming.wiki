@@ -1,13 +1,13 @@
-|              Entity extensions               | Out | Description |
+|            Crankshaft extensions             | Out | Description |
 |:---------------------------------------------|:---:|:------------|
 |![image][ref-e]:`allPiston`(![image][ref-xxx])|![image][ref-n]|Returns the count of all piston keys|
-|![image][ref-e]:`clrPiston`(![image][ref-xxx])|![image][ref-e]|Clears the pistons from the expression chip|
+|![image][ref-e]:`clrPiston`(![image][ref-xxx])|![image][ref-e]|Clears the pistons from the crankshaft entity|
 |![image][ref-e]:`cntPiston`(![image][ref-xxx])|![image][ref-n]|Returns the count of integer piston keys|
-|![image][ref-e]:`cnvPistonMark`(![image][ref-xxx])|![image][ref-v]|Converts the crankshaft mark vector local to the base entity with general mark and base|
-|![image][ref-e]:`cnvPistonMark`(![image][ref-e])|![image][ref-v]|Converts the crankshaft mark vector local to the base entity with general mark and local base|
-|![image][ref-e]:`cnvPistonMark`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-v]|Converts the crankshaft mark vector local to the base entity with local `X`, `Y`, `Z` mark and general base|
-|![image][ref-e]:`cnvPistonMark`(![image][ref-v])|![image][ref-v]|Converts the crankshaft mark vector local to the base entity with local mark and general base|
-|![image][ref-e]:`cnvPistonMark`(![image][ref-v],![image][ref-e])|![image][ref-v]|Converts the crankshaft mark vector local to the base entity with local mark and local base|
+|![image][ref-e]:`cnvPistonMark`(![image][ref-xxx])|![image][ref-v]|Converts the crankshaft marker vector local to the base entity with general marker and base|
+|![image][ref-e]:`cnvPistonMark`(![image][ref-e])|![image][ref-v]|Converts the crankshaft marker vector local to the base entity with general marker and local base|
+|![image][ref-e]:`cnvPistonMark`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-v]|Converts the crankshaft marker vector local to the base entity with local `X`, `Y`, `Z` marker and general base|
+|![image][ref-e]:`cnvPistonMark`(![image][ref-v])|![image][ref-v]|Converts the crankshaft marker vector local to the base entity with local marker and general base|
+|![image][ref-e]:`cnvPistonMark`(![image][ref-v],![image][ref-e])|![image][ref-v]|Converts the crankshaft marker vector local to the base entity with local marker and local base|
 |![image][ref-e]:`getPiston`(![image][ref-n],![image][ref-n])|![image][ref-n]|Returns the piston bearing timing by an integer key|
 |![image][ref-e]:`getPiston`(![image][ref-n],![image][ref-v])|![image][ref-n]|Returns the piston vector timing by an integer key|
 |![image][ref-e]:`getPiston`(![image][ref-s],![image][ref-n])|![image][ref-n]|Returns the piston bearing timing by a string key|
@@ -42,7 +42,6 @@
 |![image][ref-e]:`isPistonWaveX`(![image][ref-s])|![image][ref-n]|Returns flag if the piston is in [`cross product`](https://en.wikipedia.org/wiki/Cross_product) [`wave`](https://en.wikipedia.org/wiki/Sine) mode by a string key|
 |![image][ref-e]:`remPiston`(![image][ref-n])|![image][ref-e]|Removes the piston by an integer key|
 |![image][ref-e]:`remPiston`(![image][ref-s])|![image][ref-e]|Removes the piston by a string key|
-|![image][ref-e]:`setPistonBase`(![image][ref-xxx])|![image][ref-e]|Stores the expression chip general base entity using no arguments|
 |![image][ref-e]:`setPistonExpo`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonExpo`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..100]` timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonExpo`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by a string key and highest point angle in degrees|
@@ -70,10 +69,11 @@
 |:---------------------------------|:---:|:------------|
 |`getPistonAxis`(![image][ref-xxx])|![image][ref-v]|Returns the expression chip general axis local vector using number `X`|
 |`getPistonBase`(![image][ref-xxx])|![image][ref-e]|Returns the expression chip general base entity using no arguments|
-|`getPistonMark`(![image][ref-xxx])|![image][ref-v]|Returns the expression chip general rotation mark local vector using no arguments|
+|`getPistonMark`(![image][ref-xxx])|![image][ref-v]|Returns the expression chip general rotation marker local vector using no arguments|
 |`resPistonAxis`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general axis local vector using no arguments|
 |`resPistonBase`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general base entity using no arguments|
-|`resPistonMark`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general rotation mark local vector using no arguments|
+|`resPistonMark`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general rotation marker local vector using no arguments|
+|`resPistonTune`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) using no arguments|
 |`setPistonAxis`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general axis local vector using number `X`|
 |`setPistonAxis`(![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general axis local vector using numbers `X` and `Y`|
 |`setPistonAxis`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general axis local vector using numbers `X`, `Y` and `Z`|
@@ -81,12 +81,12 @@
 |`setPistonAxis`(![image][ref-v])|![image][ref-xxx]|Stores the expression chip general axis local vector using a `3D` vector|
 |`setPistonAxis`(![image][ref-xv2])|![image][ref-xxx]|Stores the expression chip general axis local vector using a `2D` vector|
 |`setPistonBase`(![image][ref-e])|![image][ref-xxx]|Stores the expression chip general base entity using an entity|
-|`setPistonMark`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation mark local vector using number `X`|
-|`setPistonMark`(![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation mark local vector using numbers `X` and `Y`|
-|`setPistonMark`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation mark local vector using numbers `X`, `Y` and `Z`|
-|`setPistonMark`(![image][ref-r])|![image][ref-xxx]|Stores the expression chip general rotation mark local vector using array|
-|`setPistonMark`(![image][ref-v])|![image][ref-xxx]|Stores the expression chip general rotation mark local vector using `3D` vector|
-|`setPistonMark`(![image][ref-xv2])|![image][ref-xxx]|Stores the expression chip general rotation mark local vector using `2D` vector|
+|`setPistonMark`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using number `X`|
+|`setPistonMark`(![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using numbers `X` and `Y`|
+|`setPistonMark`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using numbers `X`, `Y` and `Z`|
+|`setPistonMark`(![image][ref-r])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using array|
+|`setPistonMark`(![image][ref-v])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using `3D` vector|
+|`setPistonMark`(![image][ref-xv2])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using `2D` vector|
 |`setPistonTune`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) using number `C`|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
