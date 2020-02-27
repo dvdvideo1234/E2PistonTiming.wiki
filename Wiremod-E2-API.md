@@ -67,7 +67,7 @@
 
 |        General functions         | Out | Description |
 |:---------------------------------|:---:|:------------|
-|`getPistonAxis`(![image][ref-xxx])|![image][ref-v]|Returns the expression chip general axis local vector using number `X`|
+|`getPistonAxis`(![image][ref-xxx])|![image][ref-v]|Returns the expression chip general axis local vector using no arguments|
 |`getPistonBase`(![image][ref-xxx])|![image][ref-e]|Returns the expression chip general base entity using no arguments|
 |`getPistonMark`(![image][ref-xxx])|![image][ref-v]|Returns the expression chip general rotation marker local vector using no arguments|
 |`resPistonAxis`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general axis local vector using no arguments|
