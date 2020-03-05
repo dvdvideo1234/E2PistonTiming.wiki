@@ -60,7 +60,7 @@ You can use this operation mode to obtain an [exponential][ref-expo] output sign
 <entity_shaft>:setPistonExpo(<key>, <angle_top>)
 
 -- You can use the global E2 coefficient ( Default is N = 10 )
-<entity_shaft>:setPistonExpc(<exp_coef>)
+setPistonExpc(<exp_coef>)
 <entity_shaft>:setPistonExpo(<key>, <angle_top>)
 
 -- You can create a piston with its own coefficient 
@@ -74,7 +74,7 @@ You can use this operation mode to obtain an [logarithmic][ref-logn] output sign
 <entity_shaft>:setPistonLogn(<key>, <angle_top>)
 
 -- You can use the global E2 coefficient ( Default is N = 10 )
-<entity_shaft>:setPistonLogc(<log_coef>)
+setPistonLogc(<log_coef>)
 <entity_shaft>:setPistonLogn(<key>, <angle_top>)
 
 -- You can create a piston with its own coefficient 
