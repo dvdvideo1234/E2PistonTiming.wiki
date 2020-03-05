@@ -16,8 +16,8 @@
 |![image][ref-e]:`getPistonAxis`(![image][ref-s])|![image][ref-v]|Returns the shaft rotation axis by a string key|
 |![image][ref-e]:`getPistonExpc`(![image][ref-n])|![image][ref-n]|Returns the piston [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by an integer key|
 |![image][ref-e]:`getPistonExpc`(![image][ref-s])|![image][ref-n]|Returns the piston [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by a string key|
-|![image][ref-e]:`getPistonLogc`(![image][ref-n])|![image][ref-n]|Returns the piston logarithmic tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by an integer key|
-|![image][ref-e]:`getPistonLogc`(![image][ref-s])|![image][ref-n]|Returns the piston logarithmic tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by a string key|
+|![image][ref-e]:`getPistonLogc`(![image][ref-n])|![image][ref-n]|Returns the piston [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by an integer key|
+|![image][ref-e]:`getPistonLogc`(![image][ref-s])|![image][ref-n]|Returns the piston [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by a string key|
 |![image][ref-e]:`getPistonMax`(![image][ref-n])|![image][ref-n]|Returns the piston number highest point parameter by an integer key|
 |![image][ref-e]:`getPistonMax`(![image][ref-s])|![image][ref-n]|Returns the piston number highest point parameter by a string key|
 |![image][ref-e]:`getPistonMaxX`(![image][ref-n])|![image][ref-v]|Returns the piston vector highest point parameter by an integer key|
@@ -28,8 +28,8 @@
 |![image][ref-e]:`getPistonMinX`(![image][ref-s])|![image][ref-v]|Returns the piston vector lowest point parameter by a string key|
 |![image][ref-e]:`isPistonExpo`(![image][ref-n])|![image][ref-n]|Returns flag if the piston is in [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) mode by an integer key|
 |![image][ref-e]:`isPistonExpo`(![image][ref-s])|![image][ref-n]|Returns flag if the piston is in [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) mode by a string key|
-|![image][ref-e]:`isPistonLogn`(![image][ref-n])|![image][ref-n]|Returns flag if the piston is in logarithmic mode by an integer key|
-|![image][ref-e]:`isPistonLogn`(![image][ref-s])|![image][ref-n]|Returns flag if the piston is in logarithmic mode by a string key|
+|![image][ref-e]:`isPistonLogn`(![image][ref-n])|![image][ref-n]|Returns flag if the piston is in [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) mode by an integer key|
+|![image][ref-e]:`isPistonLogn`(![image][ref-s])|![image][ref-n]|Returns flag if the piston is in [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) mode by a string key|
 |![image][ref-e]:`isPistonRamp`(![image][ref-n])|![image][ref-n]|Returns flag if the piston is in [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) mode by an integer key|
 |![image][ref-e]:`isPistonRamp`(![image][ref-s])|![image][ref-n]|Returns flag if the piston is in [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) mode by a string key|
 |![image][ref-e]:`isPistonRoot`(![image][ref-n])|![image][ref-n]|Returns flag if the piston is in [`square root`](https://en.wikipedia.org/wiki/Square_root) mode by an integer key|
@@ -50,10 +50,10 @@
 |![image][ref-e]:`setPistonExpo`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonExpo`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:`setPistonExpo`(![image][ref-s],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by a string key and highest point angle in degrees|
-|![image][ref-e]:`setPistonLoga`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates logarithmic default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by an integer key and highest point angle in degrees|
-|![image][ref-e]:`setPistonLoga`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates logarithmic tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by an integer key and highest point angle in degrees|
-|![image][ref-e]:`setPistonLoga`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates logarithmic default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by a string key and highest point angle in degrees|
-|![image][ref-e]:`setPistonLoga`(![image][ref-s],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates logarithmic tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by a string key and highest point angle in degrees|
+|![image][ref-e]:`setPistonLogs`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by an integer key and highest point angle in degrees|
+|![image][ref-e]:`setPistonLogs`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by an integer key and highest point angle in degrees|
+|![image][ref-e]:`setPistonLogs`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by a string key and highest point angle in degrees|
+|![image][ref-e]:`setPistonLogs`(![image][ref-s],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:`setPistonRamp`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonRamp`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:`setPistonRoot`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`square root`](https://en.wikipedia.org/wiki/Square_root) timed piston by an integer key and highest point angle in degrees|
@@ -81,7 +81,7 @@
 |`resPistonAxis`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general axis local vector using no arguments|
 |`resPistonBase`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general base entity using no arguments|
 |`resPistonExpc`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) using no arguments|
-|`resPistonLogc`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general logarithmic tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) using no arguments|
+|`resPistonLogc`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) using no arguments|
 |`resPistonMark`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general rotation marker local vector using no arguments|
 |`setPistonAxis`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general axis local vector using number `X`|
 |`setPistonAxis`(![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general axis local vector using numbers `X` and `Y`|
@@ -91,7 +91,7 @@
 |`setPistonAxis`(![image][ref-xv2])|![image][ref-xxx]|Stores the expression chip general axis local vector using a `2D` vector|
 |`setPistonBase`(![image][ref-e])|![image][ref-xxx]|Stores the expression chip general base entity using an entity|
 |`setPistonExpc`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) using number|
-|`setPistonLogc`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general logarithmic tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) using number|
+|`setPistonLogc`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) using number|
 |`setPistonMark`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using number `X`|
 |`setPistonMark`(![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using numbers `X` and `Y`|
 |`setPistonMark`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using numbers `X`, `Y` and `Z`|
