@@ -53,18 +53,32 @@ You can use this operation mode to obtain a [square root][ref-root] output signa
 <entity_shaft>:setPistonRoot(<key>, <angle_top>)
 ```
 
-### Exponential coefficient timed piston `[8]`. Defaut is `C = 10`
-You can use this operation mode to obtain an [exponential][ref-expo] output signal, where for different `C` you will have different output signal function. The exponential coefficient `C` is bind to the value `<exp_coef>`. The initializer which misses this extra parameter defaults it to `C = 10` internally:
+### Exponential coefficient timed piston `[8]`. Default is `N = 10`
+You can use this operation mode to obtain an [exponential][ref-expo] output signal, where for different `N` you will have different output signal functions. The exponential coefficient `N` is bind to the value `<exp_coef>`. The initializer which misses this extra parameter defaults it to `N = 10` internally:
 ```lua
--- You can create a piston with coefficient C = 10
+-- You can create a piston with coefficient N = 10
 <entity_shaft>:setPistonExpo(<key>, <angle_top>)
 
--- You can use the global E2 coefficient ( default is C = 10 )
-<entity_shaft>:setPistonTune(<exp_coef>)
+-- You can use the global E2 coefficient ( Default is N = 10 )
+<entity_shaft>:setPistonExpc(<exp_coef>)
 <entity_shaft>:setPistonExpo(<key>, <angle_top>)
 
--- You can create a piston with its coefficient 
+-- You can create a piston with its own coefficient 
 <entity_shaft>:setPistonExpo(<key>, <angle_top>, <exp_coef>)
+```
+
+### Logarithmic coefficient timed piston `[9]`. Defaut is `N = 10`
+You can use this operation mode to obtain an [logarithmic][ref-logn] output signal, where for different `N` you will have different output signal functions. The logarithmic coefficient `N` is bind to the value `<log_coef>`. The initializer which misses this extra parameter defaults it to `N = 10` internally:
+```lua
+-- You can create a piston with coefficient N = 10
+<entity_shaft>:setPistonLogn(<key>, <angle_top>)
+
+-- You can use the global E2 coefficient ( Default is N = 10 )
+<entity_shaft>:setPistonLogc(<log_coef>)
+<entity_shaft>:setPistonLogn(<key>, <angle_top>)
+
+-- You can create a piston with its own coefficient 
+<entity_shaft>:setPistonLogn(<key>, <angle_top>, <log_coef>)
 ```
 
 ### Calculation of the forces
@@ -76,8 +90,12 @@ Sign ![img][ref-BLUE], sine-wave ![img][ref-RED], triangular ![img][ref-GREEN], 
 ![image][ref-modes]
 
 ### How does the exponential coefficient affects the output signal
-This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [ramp][ref-ramp] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for numbers closer to `0`, so does [ramp][ref-ramp]. If the value becomes `0`, the output is zero, so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `C` ( def. `C = 10` ) is shown in the figure below:
-![image][ref-coefs]
+This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [ramp][ref-ramp] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for numbers closer to `0`, so does [ramp][ref-ramp]. If the value becomes `0`, the output is [ramp][ref-ramp], so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
+![image][ref-coefexp]
+
+### How does the logarithmic coefficient affects the output signal
+This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [ramp][ref-ramp] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for numbers closer to `0`, so does [ramp][ref-ramp]. If the value becomes `0`, the output is [ramp][ref-ramp], so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
+![image][ref-coeflog]
 
 [ref-RED]: https://via.placeholder.com/15x15.png/ff0000/000000?text=RED
 [ref-GREEN]: https://via.placeholder.com/15x15.png/00ff00/000000?text=GREEN
@@ -86,8 +104,10 @@ This parameter is a positive number that controls how close the graph will be ei
 [ref-CYAN]: https://via.placeholder.com/15x15.png/00ffff/000000?text=CYAN
 [ref-MAGEN]: https://via.placeholder.com/15x15.png/ff00ff/000000?text=MAGEN
 [ref-modes]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/all_modes.PNG
-[ref-coefs]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/exponential_coefficient.PNG
+[ref-coefexp]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/exponential_coefficient.PNG
+[ref-coeflog]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/logarithmic_coefficient.PNG
 [ref-expo]: https://en.wikipedia.org/wiki/Exponentiation
+[ref-logn]: https://en.wikipedia.org/wiki/Logarithm
 [ref-root]: https://en.wikipedia.org/wiki/Square_root
 [ref-troc]: https://en.wikipedia.org/wiki/Trochoid
 [ref-demo]: https://github.com/pkulchenko/ZeroBraneEduPack/blob/master/control-samples/piston.lua
