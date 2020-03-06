@@ -14,10 +14,10 @@
 |![image][ref-e]:`getPiston`(![image][ref-s],![image][ref-v])|![image][ref-n]|Returns the piston vector timing by a string key|
 |![image][ref-e]:`getPistonAxis`(![image][ref-n])|![image][ref-v]|Returns the shaft rotation axis by an integer key|
 |![image][ref-e]:`getPistonAxis`(![image][ref-s])|![image][ref-v]|Returns the shaft rotation axis by a string key|
-|![image][ref-e]:`getPistonExpc`(![image][ref-n])|![image][ref-n]|Returns the piston [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by an integer key|
-|![image][ref-e]:`getPistonExpc`(![image][ref-s])|![image][ref-n]|Returns the piston [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by a string key|
-|![image][ref-e]:`getPistonLogc`(![image][ref-n])|![image][ref-n]|Returns the piston [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by an integer key|
-|![image][ref-e]:`getPistonLogc`(![image][ref-s])|![image][ref-n]|Returns the piston [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by a string key|
+|![image][ref-e]:`getPistonExpC`(![image][ref-n])|![image][ref-n]|Returns the piston [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by an integer key|
+|![image][ref-e]:`getPistonExpC`(![image][ref-s])|![image][ref-n]|Returns the piston [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by a string key|
+|![image][ref-e]:`getPistonLogC`(![image][ref-n])|![image][ref-n]|Returns the piston [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by an integer key|
+|![image][ref-e]:`getPistonLogC`(![image][ref-s])|![image][ref-n]|Returns the piston [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by a string key|
 |![image][ref-e]:`getPistonMax`(![image][ref-n])|![image][ref-n]|Returns the piston number highest point parameter by an integer key|
 |![image][ref-e]:`getPistonMax`(![image][ref-s])|![image][ref-n]|Returns the piston number highest point parameter by a string key|
 |![image][ref-e]:`getPistonMaxX`(![image][ref-n])|![image][ref-v]|Returns the piston vector highest point parameter by an integer key|
@@ -26,8 +26,8 @@
 |![image][ref-e]:`getPistonMin`(![image][ref-s])|![image][ref-n]|Returns the piston number lowest point parameter by a string key|
 |![image][ref-e]:`getPistonMinX`(![image][ref-n])|![image][ref-v]|Returns the piston vector lowest point parameter by an integer key|
 |![image][ref-e]:`getPistonMinX`(![image][ref-s])|![image][ref-v]|Returns the piston vector lowest point parameter by a string key|
-|![image][ref-e]:`getPistonPowc`(![image][ref-n])|![image][ref-n]|Returns the piston power tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by an integer key|
-|![image][ref-e]:`getPistonPowc`(![image][ref-s])|![image][ref-n]|Returns the piston power tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by a string key|
+|![image][ref-e]:`getPistonPowC`(![image][ref-n])|![image][ref-n]|Returns the piston power tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by an integer key|
+|![image][ref-e]:`getPistonPowC`(![image][ref-s])|![image][ref-n]|Returns the piston power tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by a string key|
 |![image][ref-e]:`isPistonExpo`(![image][ref-n])|![image][ref-n]|Returns flag if the piston is in [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) mode by an integer key|
 |![image][ref-e]:`isPistonExpo`(![image][ref-s])|![image][ref-n]|Returns flag if the piston is in [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) mode by a string key|
 |![image][ref-e]:`isPistonLogn`(![image][ref-n])|![image][ref-n]|Returns flag if the piston is in [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) mode by an integer key|
@@ -84,10 +84,10 @@
 |`getPistonMark`(![image][ref-xxx])|![image][ref-v]|Returns the expression chip general rotation marker local vector using no arguments|
 |`resPistonAxis`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general axis local vector using no arguments|
 |`resPistonBase`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general base entity using no arguments|
-|`resPistonExpc`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` using no arguments|
-|`resPistonLogc`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` using no arguments|
+|`resPistonExpC`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` using no arguments|
+|`resPistonLogC`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` using no arguments|
 |`resPistonMark`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general rotation marker local vector using no arguments|
-|`resPistonPowc`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general power tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0.5]` using no arguments|
+|`resPistonPowC`(![image][ref-xxx])|![image][ref-xxx]|Clears the expression chip general power tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0.5]` using no arguments|
 |`setPistonAxis`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general axis local vector using number `X`|
 |`setPistonAxis`(![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general axis local vector using numbers `X` and `Y`|
 |`setPistonAxis`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general axis local vector using numbers `X`, `Y` and `Z`|
@@ -95,15 +95,15 @@
 |`setPistonAxis`(![image][ref-v])|![image][ref-xxx]|Stores the expression chip general axis local vector using a `3D` vector|
 |`setPistonAxis`(![image][ref-xv2])|![image][ref-xxx]|Stores the expression chip general axis local vector using a `2D` vector|
 |`setPistonBase`(![image][ref-e])|![image][ref-xxx]|Stores the expression chip general base entity using an entity|
-|`setPistonExpc`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` using number|
-|`setPistonLogc`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` using number|
+|`setPistonExpC`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` using number|
+|`setPistonLogC`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` using number|
 |`setPistonMark`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using number `X`|
 |`setPistonMark`(![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using numbers `X` and `Y`|
 |`setPistonMark`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using numbers `X`, `Y` and `Z`|
 |`setPistonMark`(![image][ref-r])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using array|
 |`setPistonMark`(![image][ref-v])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using `3D` vector|
 |`setPistonMark`(![image][ref-xv2])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using `2D` vector|
-|`setPistonPowc`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general power tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` using number|
+|`setPistonPowC`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general power tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` using number|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
