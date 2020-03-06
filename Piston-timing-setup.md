@@ -94,8 +94,12 @@ If you wonder how the piston forces are calculated and what laws and functions t
 
 ### Output signal chart
 All the piston modes can be seen in the chart below, where piston internal signals are situated.
-Sign ![img][ref-BLUE], sine-wave ![img][ref-RED], triangular ![img][ref-GREEN], trochoid ![img][ref-CYAN], root ![img][ref-MAGEN], exponential and logarithmic with default `N = 10` ![img][ref-YELLOW]
+Sign ![img][ref-BLUE], sine-wave ![img][ref-RED], triangular ![img][ref-GREEN], trochoid ![img][ref-CYAN], power `N = 0.5` ![img][ref-MAGEN], exponential and logarithmic with default `N = 10` ![img][ref-YELLOW]
 ![image][ref-modes]
+
+### How does the power coefficient affects the output signal
+This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [impulse][ref-impulse] timing. As the value goes up to its maximum amount of `500`, so more [impulse][ref-impulse] like the timing gets and as for numbers closer to `0`, so does [sign][ref-sign]. If the value becomes `0`, the output is [sign][ref-sign], if the value is `1` the output is [ramp][ref-ramp], so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `N` ( def. `N = 0.5` ) is shown in the figure below:
+![image][ref-coefpow]
 
 ### How does the exponential coefficient affects the output signal
 This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [ramp][ref-ramp] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for numbers closer to `0`, so does [ramp][ref-ramp]. If the value becomes `0`, the output is [ramp][ref-ramp], so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
@@ -111,9 +115,11 @@ This parameter is a positive number that controls how close the graph will be ei
 [ref-YELLOW]: https://via.placeholder.com/15x15.png/ffff00/000000?text=YELLOW
 [ref-CYAN]: https://via.placeholder.com/15x15.png/00ffff/000000?text=CYAN
 [ref-MAGEN]: https://via.placeholder.com/15x15.png/ff00ff/000000?text=MAGEN
+[ref-impulse]: https://en.wikipedia.org/wiki/Dirac_delta_function
 [ref-modes]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/all_modes.PNG
 [ref-coefexp]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/exponential_coefficient.PNG
 [ref-coeflog]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/logarithmic_coefficient.PNG
+[ref-coefpow]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/power_coefficient.PNG
 [ref-expo]: https://en.wikipedia.org/wiki/Exponentiation
 [ref-logn]: https://en.wikipedia.org/wiki/Logarithm
 [ref-root]: https://en.wikipedia.org/wiki/Square_root
