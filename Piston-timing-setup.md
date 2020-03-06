@@ -47,10 +47,18 @@ You can use this operating mode to obtain a half-circle [trochoid-like][ref-troc
 <entity_shaft>:setPistonTroc(<key>, <angle_top>)
 ```
 
-### Square root timed piston `[7]`
-You can use this operation mode to obtain a [square root][ref-root] output signal. This internally raises the ramp signal to the power of `0.5` calculating root more efficiently than calling `math.sqrt()`:
+### Power coefficient timed piston `[7]`. Default is `N = 0.5`
+You can use this operation mode to obtain an [X^N][ref-expo] output signal, where for different `N` you will have different output signal functions. The power coefficient `N` is bind to the value `<pow_coef>`. The initializer which misses this extra parameter defaults it to `N = 0.5` internally:
 ```lua
-<entity_shaft>:setPistonRoot(<key>, <angle_top>)
+-- You can create a piston with coefficient N = 0.5
+<entity_shaft>:setPistonExpo(<key>, <angle_top>)
+
+-- You can use the global E2 coefficient ( Default is N = 0.5 )
+setPistonExpc(<pow_coef>)
+<entity_shaft>:setPistonExpo(<key>, <angle_top>)
+
+-- You can create a piston with its own coefficient 
+<entity_shaft>:setPistonExpo(<key>, <angle_top>, <pow_coef>)
 ```
 
 ### Exponential coefficient timed piston `[8]`. Default is `N = 10`
