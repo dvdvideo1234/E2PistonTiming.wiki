@@ -26,8 +26,8 @@
 |![image][ref-e]:`getPistonTune`(![image][ref-s])|![image][ref-n]|Returns the piston tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) by a string key|
 |![image][ref-e]:`isPistonExpo`(![image][ref-n])|![image][ref-n]|Returns flag if the piston is in [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) mode by an integer key|
 |![image][ref-e]:`isPistonExpo`(![image][ref-s])|![image][ref-n]|Returns flag if the piston is in [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) mode by a string key|
-|![image][ref-e]:`isPistonLogn`(![image][ref-n])|![image][ref-n]|Returns flag if the piston is in [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) mode by an integer key|
-|![image][ref-e]:`isPistonLogn`(![image][ref-s])|![image][ref-n]|Returns flag if the piston is in [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) mode by a string key|
+|![image][ref-e]:`isPistonLogn`(![image][ref-n])|![image][ref-n]|Returns flag if the piston is in [`logarithmic`](https://en.wikipedia.org/wiki/Trapezoid) mode by an integer key|
+|![image][ref-e]:`isPistonLogn`(![image][ref-s])|![image][ref-n]|Returns flag if the piston is in [`logarithmic`](https://en.wikipedia.org/wiki/Trapezoid) mode by a string key|
 |![image][ref-e]:`isPistonPowr`(![image][ref-n])|![image][ref-n]|Returns flag if the piston is in power mode by an integer key|
 |![image][ref-e]:`isPistonPowr`(![image][ref-s])|![image][ref-n]|Returns flag if the piston is in power mode by a string key|
 |![image][ref-e]:`isPistonRamp`(![image][ref-n])|![image][ref-n]|Returns flag if the piston is in [`triangular`](https://en.wikipedia.org/wiki/Triangle_wave) mode by an integer key|
@@ -50,10 +50,10 @@
 |![image][ref-e]:`setPistonExpo`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonExpo`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:`setPistonExpo`(![image][ref-s],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by a string key and highest point angle in degrees|
-|![image][ref-e]:`setPistonLogn`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by an integer key and highest point angle in degrees|
-|![image][ref-e]:`setPistonLogn`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by an integer key and highest point angle in degrees|
-|![image][ref-e]:`setPistonLogn`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by a string key and highest point angle in degrees|
-|![image][ref-e]:`setPistonLogn`(![image][ref-s],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`logarithmic`](https://en.wikipedia.org/wiki/Logarithm) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by a string key and highest point angle in degrees|
+|![image][ref-e]:`setPistonLogn`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`logarithmic`](https://en.wikipedia.org/wiki/Trapezoid) default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by an integer key and highest point angle in degrees|
+|![image][ref-e]:`setPistonLogn`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`logarithmic`](https://en.wikipedia.org/wiki/Trapezoid) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by an integer key and highest point angle in degrees|
+|![image][ref-e]:`setPistonLogn`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates [`logarithmic`](https://en.wikipedia.org/wiki/Trapezoid) default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by a string key and highest point angle in degrees|
+|![image][ref-e]:`setPistonLogn`(![image][ref-s],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`logarithmic`](https://en.wikipedia.org/wiki/Trapezoid) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:`setPistonPowr`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates power default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonPowr`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates power tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonPowr`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates power default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by a string key and highest point angle in degrees|
@@ -123,4 +123,3 @@
 [ref-xft]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xft.png
 [ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xsc.png
 [ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xxx.png
-
