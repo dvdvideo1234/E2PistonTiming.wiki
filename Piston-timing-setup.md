@@ -51,14 +51,14 @@ You can use this operating mode to obtain a half-circle [trochoid-like][ref-troc
 You can use this operation mode to obtain an [X^N][ref-expo] output signal, where for different `N` you will have different output signal functions. The power coefficient `N` is bind to the value `<pow_coef>`. The initializer which misses this extra parameter defaults it to `N = 0.5` internally:
 ```lua
 -- You can create a piston with coefficient N = 10
-<entity_shaft>:setPistonExpo(<key>, <angle_top>)
+<entity_shaft>:setPistonPowr(<key>, <angle_top>)
 
 -- You can use the global E2 coefficient ( Default is N = 10 )
-setPistonExpc(<pow_coef>)
-<entity_shaft>:setPistonExpo(<key>, <angle_top>)
+setPistonTune(<pow_coef>)
+<entity_shaft>:setPistonPowr(<key>, <angle_top>)
 
 -- You can create a piston with its own coefficient 
-<entity_shaft>:setPistonExpo(<key>, <angle_top>, <pow_coef>)
+<entity_shaft>:setPistonPowr(<key>, <angle_top>, <pow_coef>)
 ```
 
 ### Exponential coefficient timed piston `[8]`. Default is `N = 10`
@@ -68,7 +68,7 @@ You can use this operation mode to obtain an [exponential][ref-expo] output sign
 <entity_shaft>:setPistonExpo(<key>, <angle_top>)
 
 -- You can use the global E2 coefficient ( Default is N = 10 )
-setPistonExpc(<exp_coef>)
+setPistonTune(<exp_coef>)
 <entity_shaft>:setPistonExpo(<key>, <angle_top>)
 
 -- You can create a piston with its own coefficient 
@@ -82,7 +82,7 @@ You can use this operation mode to obtain an [logarithmic][ref-logn] output sign
 <entity_shaft>:setPistonLogn(<key>, <angle_top>)
 
 -- You can use the global E2 coefficient ( Default is N = 10 )
-setPistonLogc(<log_coef>)
+setPistonTune(<log_coef>)
 <entity_shaft>:setPistonLogn(<key>, <angle_top>)
 
 -- You can create a piston with its own coefficient 
@@ -92,14 +92,14 @@ setPistonLogc(<log_coef>)
 You can use this operation mode to obtain an [trapezoidal][ref-trapez] output signal, where for different `N` you will have different output signal functions. The trapezoidal coefficient `N` is bind to the value `<trp_coef>`. The initializer which misses this extra parameter defaults it to `N = 10` internally:
 ```lua
 -- You can create a piston with coefficient N = 10
-<entity_shaft>:setPistonLogn(<key>, <angle_top>)
+<entity_shaft>:setPistonTrpz(<key>, <angle_top>)
 
 -- You can use the global E2 coefficient ( Default is N = 10 )
-setPistonLogc(<trp_coef>)
-<entity_shaft>:setPistonLogn(<key>, <angle_top>)
+setPistonTune(<trp_coef>)
+<entity_shaft>:setPistonTrpz(<key>, <angle_top>)
 
 -- You can create a piston with its own coefficient 
-<entity_shaft>:setPistonLogn(<key>, <angle_top>, <trp_coef>)
+<entity_shaft>:setPistonTrpz(<key>, <angle_top>, <trp_coef>)
 ```
 
 ### Calculation of the forces
