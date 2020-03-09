@@ -47,13 +47,13 @@ You can use this operating mode to obtain a half-circle [trochoid-like][ref-troc
 <entity_shaft>:setPistonTroc(<key>, <angle_top>)
 ```
 
-### Power coefficient timed piston `[7]`. Default is `N = 0.5`
+### Power coefficient timed piston `[7]`. Default is `N = 10`
 You can use this operation mode to obtain an [X^N][ref-expo] output signal, where for different `N` you will have different output signal functions. The power coefficient `N` is bind to the value `<pow_coef>`. The initializer which misses this extra parameter defaults it to `N = 0.5` internally:
 ```lua
--- You can create a piston with coefficient N = 0.5
+-- You can create a piston with coefficient N = 10
 <entity_shaft>:setPistonExpo(<key>, <angle_top>)
 
--- You can use the global E2 coefficient ( Default is N = 0.5 )
+-- You can use the global E2 coefficient ( Default is N = 10 )
 setPistonExpc(<pow_coef>)
 <entity_shaft>:setPistonExpo(<key>, <angle_top>)
 
@@ -88,6 +88,19 @@ setPistonLogc(<log_coef>)
 -- You can create a piston with its own coefficient 
 <entity_shaft>:setPistonLogn(<key>, <angle_top>, <log_coef>)
 ```
+### Trapezoidal coefficient timed piston `[10]`. Defaut is `N = 10`
+You can use this operation mode to obtain an [trapezoidal][ref-trapez] output signal, where for different `N` you will have different output signal functions. The trapezoidal coefficient `N` is bind to the value `<trp_coef>`. The initializer which misses this extra parameter defaults it to `N = 10` internally:
+```lua
+-- You can create a piston with coefficient N = 10
+<entity_shaft>:setPistonLogn(<key>, <angle_top>)
+
+-- You can use the global E2 coefficient ( Default is N = 10 )
+setPistonLogc(<trp_coef>)
+<entity_shaft>:setPistonLogn(<key>, <angle_top>)
+
+-- You can create a piston with its own coefficient 
+<entity_shaft>:setPistonLogn(<key>, <angle_top>, <trp_coef>)
+```
 
 ### Calculation of the forces
 If you wonder how the piston forces are calculated and what laws and functions they use, you can take a look at [this demo][ref-demo] or see [this image][ref-g] ( I know [I suck at this][ref-d] :D ) where the `pushing` piston is defined as `+1`, the `pulling` piston with `-1` and the `peaks`/`valleys` being encoded with `0` in general. This is done so every piston initialization must rotate the crankshaft in the same direction and no force is being applied when the piston is in the top or bottom position. For the non-sign related function, the maximum force is obtained at `+90` and `-90` degrees relative to the top marker origin.
@@ -98,7 +111,7 @@ Sign ![img][ref-BLUE], sine-wave ![img][ref-RED], triangular ![img][ref-GREEN], 
 ![image][ref-modes]
 
 ### How does the power coefficient affects the output signal
-This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [impulse][ref-impulse] timing. As the value goes up to its maximum amount of `500`, so more [impulse][ref-impulse] like the timing gets and as for numbers closer to `0`, so does [sign][ref-sign]. If the value becomes `0`, the output is [sign][ref-sign], if the value is `1` the output is [ramp][ref-ramp], so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `N` ( def. `N = 0.5` ) is shown in the figure below:
+This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [impulse][ref-impulse] timing. As the value goes up to its maximum amount of `500`, so more [impulse][ref-impulse] like the timing gets and as for numbers closer to `0`, so does [sign][ref-sign]. If the value becomes `0`, the output is [sign][ref-sign], if the value is `1` the output is [ramp][ref-ramp], so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
 ![image][ref-coefpow]
 
 ### How does the exponential coefficient affects the output signal
@@ -109,6 +122,10 @@ This parameter is a positive number that controls how close the graph will be ei
 This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [ramp][ref-ramp] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for numbers closer to `0`, so does [ramp][ref-ramp]. If the value becomes `0`, the output is [ramp][ref-ramp], so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
 ![image][ref-coeflog]
 
+### How does the trapezoidal coefficient affects the output signal
+This parameter is a positive number greater or equal to `1` that controls how close the graph will be either to the [ramp][ref-ramp] or the [sign][ref-sign] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for numbers closer to `1`, so does [ramp][ref-ramp]. If the value is contained in the interval from `0` to `1` the output is [ramp][ref-ramp], so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
+![image][ref-trapez]
+
 [ref-RED]: https://via.placeholder.com/15x15.png/ff0000/000000?text=RED
 [ref-GREEN]: https://via.placeholder.com/15x15.png/00ff00/000000?text=GREEN
 [ref-BLUE]: https://via.placeholder.com/15x15.png/0000ff/000000?text=BLUE
@@ -118,6 +135,7 @@ This parameter is a positive number that controls how close the graph will be ei
 [ref-impulse]: https://en.wikipedia.org/wiki/Dirac_delta_function
 [ref-modes]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/all_modes.PNG
 [ref-coefexp]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/exponential_coefficient.PNG
+[ref-trapez]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/trapezoidal_coefficient.PNG
 [ref-coeflog]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/logarithmic_coefficient.PNG
 [ref-coefpow]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/power_coefficient.PNG
 [ref-expo]: https://en.wikipedia.org/wiki/Exponentiation
