@@ -4,11 +4,14 @@ For example, the Expression2 snippets below are equivalent and are also presente
 ### When using bearing data as a number ![][ref-n]
 
 #### Sign timing (`1`) `Mode = 1`
-Initialization:  
+Initialization:
+
 ```lua
 Shaft:setPistonSign(1, 55.306)
 ```
-Usage:  
+
+Usage:
+
 ```lua
 BER = Chip:bearing(GPS)
 Shaft:getPiston(1, BER)
@@ -17,11 +20,14 @@ Shaft:getPiston(N, BER)
 ```
 
 #### Wave timing (`10`) `Mode = 2`
-Initialization:  
+Initialization:
+
 ```lua
 Shaft:setPistonWave(1, 55.306)
 lua
-Usage:  
+
+Usage:
+
 ```lua
 BER = Chip:bearing(GPS)
 Shaft:getPiston(1, BER)
@@ -30,30 +36,36 @@ Shaft:getPiston(N, BER)
 ```
 
 #### Symmetrical triangular ramp timing (`3`) `Mode = 5`
-Initialization:  
+Initialization:
+
 ```lua
 Shaft:setPistonRamp(1, 55.306)
 ```
-Usage:  
+
+Usage:
+
 ```lua
 BER = Chip:bearing(GPS)
-`Shaft:getPiston(1, BER)
-`Shaft:getPiston(2, BER)
-`Shaft:getPiston(N, BER)
+Shaft:getPiston(1, BER)
+Shaft:getPiston(2, BER)
+Shaft:getPiston(N, BER)
 ```
 
 ### When using bearing data as a vector ![][ref-v]
 
 #### Cross product sign timing (`6`) `Mode = 4`
-Initialization:  
+Initialization:
+
 ```lua
 Shaft = entity()
 Base = Shaft:isConstrainedTo("axis")
 Base:setPistonBase()
 Base:setPistonAxis(0.601048110939, -0.79921284295, 0)
 Shaft:setPistonSignX(1, VBER)
-``` 
-Usage:  
+```
+
+Usage:
+
 ```lua
 BER = Shaft:cnvPistonMark()
 Shaft:getPiston(1, BER)
@@ -62,7 +74,8 @@ Shaft:getPiston(N, BER)
 ```
 
 #### Cross product wave timing (`5`) `Mode = 3`
-Initialization:  
+Initialization:
+
 ```lua
 Shaft = entity()
 Base = Shaft:isConstrainedTo("axis")
@@ -70,7 +83,9 @@ Base:setPistonBase()
 Base:setPistonAxis(0.601048110939, -0.79921284295, 0)
 Shaft:setPistonSignX(1, VBER)
 ```
-Usage:  
+
+Usage:
+
 ```lua
 BER = Shaft:cnvPistonMark()
 Shaft:getPiston(1, BER)
@@ -80,4 +95,4 @@ Shaft:getPiston(N, BER)
 
 [ref-e2-equ]: https://github.com/dvdvideo1234/E2PistonTiming/blob/master/data/Expression2/equivalent.txt
 [ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png
-[ref-v]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-v.png 
+[ref-v]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-v.png
