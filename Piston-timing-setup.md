@@ -104,7 +104,7 @@ setPistonTune(<trp_coef>)
 ```
 
 ### Calculation of the forces
-If you wonder how the piston forces are calculated and what laws and functions they use, you can take a look at [this demo][ref-demo] or see [this image][ref-g] ( I know [I suck at this][ref-d] :D ) where the `pushing` piston is defined as `+1`, the `pulling` piston with `-1` and the `peaks`/`valleys` being encoded with `0` in general. This is done so every piston initialization must rotate the crankshaft in the same direction and no force is being applied when the piston is in the top or bottom position. For the non-sign related function, the maximum force is obtained at `+90` and `-90` degrees relative to the top marker origin.
+If you wonder how the piston forces are calculated and what laws and functions they use, you can take a look at [this demo][ref-demo] or see [this image][ref-g] ( I know [I suck at this][ref-d] :D ) where the `peaks` being `pushing` piston is defined as `+1`, the `pulling` piston with `-1` and the `valleys` being encoded with `0` in general. This is done so every piston initialization must rotate the crankshaft in the same direction and no force is being applied when the piston is in the top or bottom position. For the control functions, the maximum force is obtained at `+90` and `-90` degrees relative to the top marker origin.
 
 ### Output signal chart
 All the piston modes can be seen in the chart below, where piston internal signals are situated.
