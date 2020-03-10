@@ -24,7 +24,7 @@ Initialization:
 
 ```lua
 Shaft:setPistonWave(1, 55.306)
-lua
+```
 
 Usage:
 
