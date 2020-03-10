@@ -2,7 +2,7 @@
 
 It is always nice if your engine crankshaft is the actual [Expression2][ref-e2] chip, so you will have internal parameterization for calculating the pistons control angle directions, rather than dedicated props which do the exact thing like a line of [Expression2][ref-e2] code does. A good example of that is replacing the [GPS][ref-gps] of the piston with a local offset vector relative to the engine's base entity. The internal routine data type can be either `number` ![][ref-n]
 or a `vector` ![][ref-n] and depends on how the internal calculations are handled:
-|
+
 [![](http://img.youtube.com/vi/lRTNCEyE-Bk/1.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
 [![](http://img.youtube.com/vi/lRTNCEyE-Bk/2.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
 [![](http://img.youtube.com/vi/lRTNCEyE-Bk/3.jpg)](http://www.youtube.com/watch?v=lRTNCEyE-Bk "")
