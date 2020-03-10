@@ -8,20 +8,20 @@ It is always nice if your engine crankshaft is the actual [Expression2][ref-e2] 
 
 **If you use the bearing from the piston's nearest point then its rotation [becomes reversed][ref-yt-referse]**
 
-### Sign timed piston `[1]`
+### Sign timed piston `[1]` ![][ref-n]
 When you want to use the internal piston functionality, the first thing you must do is attach a piston to the [entity][ref-entity], which your pistons are roped to. You must use the piston's starting angle, which can be provided by your shaft bearing relative to the wire [GPS][ref-gps]. The angle format used is `0/180/-180/0` Rotate the crankshaft so that the piston you are timing goes to the position where its distance to the crankshaft is the longest. Save the angle that the [E2][ref-e2] [GPS][ref-gps] [bearing][ref-bearing] provides. Let's say the value is `45` degrees, so to attach a piston you must use a key and the starting angle above. There are a bunch of options for the piston force function. The first one is a sign function so you can call:
 ```lua
 <entity_shaft>:setPistonSign(<key>, <angle_top>)
 ```
 Where `<entity_shaft>` is the entity reference to the engine crankshaft and `<key>` is the key that stores the piston information that can be either `string` ![image][ref-s] or a `number` ![image][ref-n]. The second argument `<angle_top>` represents ( `45` in the example: `Shaft:setPistonSign("Red", 45)` ) the [bearing amount][ref-bearing] which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point )
 
-### Sine wave timed piston `[2]`
+### Sine wave timed piston `[2]` ![][ref-n]
 If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. The option calculates the [`math.sin()`][ref-sine] function internally so it might be slower:
 ```lua
 <entity_shaft>:setPistonWave(<key>, <angle_top>)
 ```
 
-### Cross-product timed piston `[3]`
+### Cross-product timed piston `[3]` ![][ref-v]
 The third and fourth options are using vector [cross-product][ref-cross] [timings][ref-timing] for the [pistons][ref-piston] if you wish to use it then you must call:
 ```lua
 setPistonBase()
@@ -32,22 +32,22 @@ setPistonMark(<vector_mark>)
 By entering the first three lines, you store the process parameters `<entity_base>`, `<vector_mark>` and `<vector_axis>` globally for the given expression chip. The `<key>` parameter you know what it does ( as described above ) and will not be explained further. The `<vector_top>` is the vector equivalent of above API's `<angle_top>` is a local vector relative to the entity `<entity_base>`, which points to the top direction of the piston stroke. The `<entity_base>` is the base prop you have been using for constraining everything to ( e.g. `sliders`, `ball-sockets`, `axes`, but **NOT** `ropes` ) a.k.a. the engine main prop. The `<vector_axis>` parameter is the local axis relative to `<entity_base>` that the cross product must be compared with. The parameter `<entity_shaft>` is the engine crankshaft entity e.g. the one that pistons rotate by going up and down. This results in a [waveform][ref-sine] like the one below:  
 ![img-cross][ref-cross]
 
-### Cross-product sign timed piston `[4]`
+### Cross-product sign timed piston `[4]` ![][ref-v]
 For obtaining a [sign][ref-sign] output, initialize the piston as `setPistonSignX`. By doing that you are forcing the API to use a sign function on the dot product result between the cross product and the local axis.
 
-### Ramp timed piston `[5]`
+### Ramp timed piston `[5]` ![][ref-n]
 If you want to obtain a [ramp][ref-ramp] piston signal, you must use the following.
 This piston mode works kinda like a [sine][ref-sine] but uses [triangilar][ref-tri] control signal instead where the maximum absolute is achieved at `+90/-90` degrees relative to the highest piston point and a minimum at `+180/-180/0` degrees.
 ```lua
 <entity_shaft>:setPistonRamp(<key>, <angle_top>)
 ```
-### Trochoid timed piston `[6]`
+### Trochoid timed piston `[6]` ![][ref-n]
 You can use this operating mode to obtain a half-circle [trochoid-like][ref-troc] output signal. In this mode, every period is positive half-circle in the positive half-period and so does the negative in the negative half-period.
 ```lua
 <entity_shaft>:setPistonTroc(<key>, <angle_top>)
 ```
 
-### Power coefficient timed piston `[7]`. Default is `N = 10`
+### Power coefficient timed piston `[7]`. Default is `N = 10` ![][ref-n]
 You can use this operation mode to obtain an [X^N][ref-expo] output signal, where for different `N` you will have different output signal functions. The power coefficient `N` is bind to the value `<pow_coef>`. The initializer which misses this extra parameter defaults it to `N = 0.5` internally:
 ```lua
 -- You can create a piston with coefficient N = 10
@@ -61,7 +61,7 @@ setPistonTune(<pow_coef>)
 <entity_shaft>:setPistonPowr(<key>, <angle_top>, <pow_coef>)
 ```
 
-### Exponential coefficient timed piston `[8]`. Default is `N = 10`
+### Exponential coefficient timed piston `[8]`. Default is `N = 10` ![][ref-n]
 You can use this operation mode to obtain an [exponential][ref-expo] output signal, where for different `N` you will have different output signal functions. The exponential coefficient `N` is bind to the value `<exp_coef>`. The initializer which misses this extra parameter defaults it to `N = 10` internally:
 ```lua
 -- You can create a piston with coefficient N = 10
@@ -75,7 +75,7 @@ setPistonTune(<exp_coef>)
 <entity_shaft>:setPistonExpo(<key>, <angle_top>, <exp_coef>)
 ```
 
-### Logarithmic coefficient timed piston `[9]`. Defaut is `N = 10`
+### Logarithmic coefficient timed piston `[9]`. Defaut is `N = 10` ![][ref-n]
 You can use this operation mode to obtain an [logarithmic][ref-logn] output signal, where for different `N` you will have different output signal functions. The logarithmic coefficient `N` is bind to the value `<log_coef>`. The initializer which misses this extra parameter defaults it to `N = 10` internally:
 ```lua
 -- You can create a piston with coefficient N = 10
@@ -88,7 +88,7 @@ setPistonTune(<log_coef>)
 -- You can create a piston with its own coefficient 
 <entity_shaft>:setPistonLogn(<key>, <angle_top>, <log_coef>)
 ```
-### Trapezoidal coefficient timed piston `[10]`. Defaut is `N = 10`
+### Trapezoidal coefficient timed piston `[10]`. Defaut is `N = 10` ![][ref-n]
 You can use this operation mode to obtain an [trapezoidal][ref-trapez] output signal, where for different `N` you will have different output signal functions. The trapezoidal coefficient `N` is bind to the value `<trp_coef>`. The initializer which misses this extra parameter defaults it to `N = 10` internally:
 ```lua
 -- You can create a piston with coefficient N = 10
@@ -156,6 +156,7 @@ This parameter is a positive number greater or equal to `1` that controls how cl
 [ref-sine]: https://en.wikipedia.org/wiki/Sine
 [ref-cross]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/cross-product.gif
 [ref-d]: https://en.wikipedia.org/wiki/Drawing
+[ref-v]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-v.png
 [ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png
 [ref-s]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-s.png
 [ref-g]: https://raw.githubusercontent.com/dvdvideo1234/E2PistonTiming/master/data/pictures/piston_sign.jpg
