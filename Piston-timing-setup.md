@@ -25,7 +25,7 @@ If you need to use a waveform function for your pistons, this will produce smoot
 ### Cross-product timed piston `[3]` ![][ref-v]
 The third and fourth options are using vector [cross-product][ref-cross] [timings][ref-timing] for the [pistons][ref-piston] if you wish to use it then you must call:
 ```lua
-setPistonBase()
+setPistonBase(<entity_base>)
 setPistonAxis(<vector_axis>)
 setPistonMark(<vector_mark>)
 <entity_shaft>:setPistonWaveX(<key>, <vector_top>)
