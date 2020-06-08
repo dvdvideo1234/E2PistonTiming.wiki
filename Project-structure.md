@@ -21,7 +21,7 @@
 `║       ╠═══`[`description.txt`][ref-21-description.txt] [911B]  
 `║       ╚═══`[`key.txt`][ref-22-key.txt] [9B]  
 `╠═══`[`license`][ref-23-license] [34kB]  
-`╠═══`[`lua`][ref-24-lua] --> Contains all GLua woremod sub-addons  
+`╠═══`[`lua`][ref-24-lua] --> Contains all GLua wiremod sub-addons  
 `║   ╚═══`[`entities`][ref-25-entities]  
 `║       ╚═══`[`gmod_wire_expression2`][ref-26-gmod%5Fwire%5Fexpression2]  
 `║           ╚═══`[`core`][ref-27-core]  
