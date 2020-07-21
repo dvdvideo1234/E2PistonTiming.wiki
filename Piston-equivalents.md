@@ -68,9 +68,8 @@ Initialization:
 
 ```lua
 Shaft = entity()
-Base = Shaft:isConstrainedTo("axis")
-setPistonBase(Base)
-Base:setPistonAxis(0.601048110939, -0.79921284295, 0)
+setPistonBase(Shaft:isConstrainedTo("axis"))
+setPistonAxis(0.601048110939, -0.79921284295, 0)
 Shaft:setPistonSignX(1, VBER)
 ```
 
@@ -88,9 +87,8 @@ Initialization:
 
 ```lua
 Shaft = entity()
-Base = Shaft:isConstrainedTo("axis")
-setPistonBase(Base)
-Base:setPistonAxis(0.601048110939, -0.79921284295, 0)
+setPistonBase(Shaft:isConstrainedTo("axis"))
+setPistonAxis(0.601048110939, -0.79921284295, 0)
 Shaft:setPistonSignX(1, VBER)
 ```
 
