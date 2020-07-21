@@ -70,7 +70,8 @@ Initialization:
 Shaft = entity()
 setPistonBase(Shaft:isConstrainedTo("axis"))
 setPistonAxis(0.601048110939, -0.79921284295, 0)
-Shaft:setPistonSignX(1, VBER)
+setPistonMark(0,0,1)
+Shaft:setPistonSignX(1, vec(0,1,0))
 ```
 
 Usage:
@@ -89,7 +90,8 @@ Initialization:
 Shaft = entity()
 setPistonBase(Shaft:isConstrainedTo("axis"))
 setPistonAxis(0.601048110939, -0.79921284295, 0)
-Shaft:setPistonSignX(1, VBER)
+setPistonMark(0,0,1)
+Shaft:setPistonSignX(1, vec(0,1,0))
 ```
 
 Usage:
