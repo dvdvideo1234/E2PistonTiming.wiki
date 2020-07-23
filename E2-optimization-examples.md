@@ -6,7 +6,7 @@ The internal [sign-timed](https://github.com/dvdvideo1234/E2PistonTiming/blob/ma
 [If you need to take this thing further][ref-conv-n] please take a look at piston ID tuples `1 > 6`, `4 > 2`, `3 > 5`. Since these tuples are 180 degrees apart, finally you can end up with only 3 timings as `(+/-)180`, `+120` and `-120`. You can do `T8 = -T1` (As `T8` is bind to timing `6`), `T4 = -T2` and `T5 = -T3`. The vector equivalent `E2` can be found [here][ref-conv-v].
 
 Congratulations! Now you have a [W18 engine][ref-w18] with only 3 [timings][ref-timings]!  
-You can play around with this system using the [W18 Napier Lion][ref-nl] engine [dupe here][ref-dupe].
+You can play around with this system using the W18 [Napier Lion][ref-nl] engine [dupe here][ref-dupe].
 
 ### Optimization example for vector ![vec][ref-v] driven pistons markers
 First of all, you can see how to create vector driven pistons that use [cross-product][ref-cross] timings, that give the same result as [sinewave][ref-sin] timing but are less hungry for your `E2` chip [performance][ref-ops]. A typical code example can be [found here][ref-vec-tim], where the global axis, marker, and base entity are used for the given `E2` chip, so the piston allocation can be created via a unique key and a dedicated marker vector. The same optimization rules apply here as well, regarding the different data type, as a vector can encode direction and magnitude. Opposite vectors will result in negating the piston force, as well as pistons with the same marker vector having the exact same output force.
