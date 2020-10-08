@@ -46,6 +46,19 @@
 |![image][ref-e]:`isPistonWaveX`(![image][ref-s])|![image][ref-n]|Returns flag if the piston is in [`cross product`](https://en.wikipedia.org/wiki/Cross_product) [`wave`](https://en.wikipedia.org/wiki/Sine) mode by a string key|
 |![image][ref-e]:`remPiston`(![image][ref-n])|![image][ref-e]|Removes the piston by an integer key|
 |![image][ref-e]:`remPiston`(![image][ref-s])|![image][ref-e]|Removes the piston by a string key|
+|![image][ref-e]:`setPistonAxis`(![image][ref-n],![image][ref-n])|![image][ref-e]|Updates the piston dedicated axis parameter by an integer key and value as number `X`|
+|![image][ref-e]:`setPistonAxis`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Updates the piston dedicated axis parameter by an integer key and value as numbers `X` and `Y`|
+|![image][ref-e]:`setPistonAxis`(![image][ref-n],![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Updates the piston dedicated axis parameter by an integer key and value as numbers `X`, `Y` and `Z`|
+|![image][ref-e]:`setPistonAxis`(![image][ref-n],![image][ref-r])|![image][ref-e]|Updates the piston dedicated axis parameter by an integer key and value as an array|
+|![image][ref-e]:`setPistonAxis`(![image][ref-n],![image][ref-v])|![image][ref-e]|Updates the piston dedicated axis parameter by an integer key and value as a `3D` vector|
+|![image][ref-e]:`setPistonAxis`(![image][ref-n],![image][ref-xv2])|![image][ref-e]|Updates the piston dedicated axis parameter by an integer key and value as a `2D` vector|
+|![image][ref-e]:`setPistonAxis`(![image][ref-s],![image][ref-n])|![image][ref-e]|Updates the piston dedicated axis parameter by a string key and value as number `X`|
+|![image][ref-e]:`setPistonAxis`(![image][ref-s],![image][ref-n],![image][ref-n])|![image][ref-e]|Updates the piston dedicated axis parameter by a string key and value as numbers `X` and `Y`|
+|![image][ref-e]:`setPistonAxis`(![image][ref-s],![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Updates the piston dedicated axis parameter by a string key and value as numbers `X`, `Y` and `Z`|
+|![image][ref-e]:`setPistonAxis`(![image][ref-s],![image][ref-r])|![image][ref-e]|Updates the piston dedicated axis parameter by a string key and value as an array|
+|![image][ref-e]:`setPistonAxis`(![image][ref-s],![image][ref-v])|![image][ref-e]|Updates the piston dedicated axis parameter by a string key and value as a `3D` vector|
+|![image][ref-e]:`setPistonAxis`(![image][ref-s],![image][ref-xv2])|![image][ref-e]|Updates the piston dedicated axis parameter by a string key and value as a `2D` vector|
+|![image][ref-e]:`setPistonBase`(![image][ref-xxx])|![image][ref-e]|Stores the expression chip general base entity using an entity|
 |![image][ref-e]:`setPistonExpo`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonExpo`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonExpo`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates [`exponential`](https://en.wikipedia.org/wiki/Exponentiation) default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by a string key and highest point angle in degrees|
@@ -72,6 +85,8 @@
 |![image][ref-e]:`setPistonTrpz`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates trapezoidal tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonTrpz`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates trapezoidal default [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[10]` timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:`setPistonTrpz`(![image][ref-s],![image][ref-n],![image][ref-n])|![image][ref-e]|Creates trapezoidal tuning [`coefficient`](https://en.wikipedia.org/wiki/Coefficient) `[0..500]` timed piston by a string key and highest point angle in degrees|
+|![image][ref-e]:`setPistonTune`(![image][ref-n],![image][ref-n])|![image][ref-n]|Updates the piston dedicated tuning in `[0..500]` parameter by an integer key and value as a `3D` vector|
+|![image][ref-e]:`setPistonTune`(![image][ref-s],![image][ref-n])|![image][ref-n]|Updates the piston dedicated tuning in `[0..500]` parameter by a string key and value as a `2D` vector|
 |![image][ref-e]:`setPistonWave`(![image][ref-n],![image][ref-n])|![image][ref-e]|Creates [`wave`](https://en.wikipedia.org/wiki/Sine) timed piston by an integer key and highest point angle in degrees|
 |![image][ref-e]:`setPistonWave`(![image][ref-s],![image][ref-n])|![image][ref-e]|Creates [`wave`](https://en.wikipedia.org/wiki/Sine) timed piston by a string key and highest point angle in degrees|
 |![image][ref-e]:`setPistonWaveX`(![image][ref-n],![image][ref-v])|![image][ref-e]|Creates [`cross product`](https://en.wikipedia.org/wiki/Cross_product) timed piston with [`wave`](https://en.wikipedia.org/wiki/Sine) output by an integer key and highest point local vector|
@@ -94,7 +109,7 @@
 |`setPistonAxis`(![image][ref-r])|![image][ref-xxx]|Stores the expression chip general axis local vector using an array|
 |`setPistonAxis`(![image][ref-v])|![image][ref-xxx]|Stores the expression chip general axis local vector using a `3D` vector|
 |`setPistonAxis`(![image][ref-xv2])|![image][ref-xxx]|Stores the expression chip general axis local vector using a `2D` vector|
-|`setPistonBase`(![image][ref-e])|![image][ref-xxx]|Stores the expression chip general base entity using an entity|
+|`setPistonBase`(![image][ref-e])|![image][ref-e]|Stores the expression chip general base entity using an entity|
 |`setPistonMark`(![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using number `X`|
 |`setPistonMark`(![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using numbers `X` and `Y`|
 |`setPistonMark`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xxx]|Stores the expression chip general rotation marker local vector using numbers `X`, `Y` and `Z`|
@@ -123,3 +138,4 @@
 [ref-xft]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xft.png
 [ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xsc.png
 [ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xxx.png
+
