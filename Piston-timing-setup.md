@@ -108,7 +108,7 @@ If you wonder how the piston forces are calculated and what laws and functions t
 
 ### Output signal chart
 All the piston modes can be seen in the chart below, where piston internal signals are situated.
-Sign ![image][ref-BLUE], sine-wave ![image][ref-RED], triangular ![image][ref-GREEN], trochoid ![image][ref-CYAN], power `N = 0.5` ![image][ref-MAGEN], exponential and logarithmic with default `N = 10` ![image][ref-YELLOW]
+Sign ![image][ref-BLUE], sine-wave ![image][ref-red], triangular ![image][ref-GREEN], trochoid ![image][ref-CYAN], power `N = 0.5` ![image][ref-MAGEN], exponential and logarithmic with default `N = 10` ![image][ref-YELLOW]
 ![image][ref-modes]
 
 ### How does the power coefficient affects the output signal
@@ -127,7 +127,7 @@ This parameter is a positive number that controls how close the graph will be ei
 This parameter is a positive number greater or equal to `1` that controls how close the graph will be either to the [ramp][ref-ramp] or the [sign][ref-sign] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for numbers closer to `1`, so does [ramp][ref-ramp]. If the value is contained in the interval from `0` to `1` the output is [ramp][ref-ramp], so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
 ![image][ref-trapez]
 
-[ref-RED]: https://via.placeholder.com/15x15.png/ff0000/000000?text=RED
+[ref-red]: https://via.placeholder.com/15x15.png/ff0000/000000?text=RED
 [ref-GREEN]: https://via.placeholder.com/15x15.png/00ff00/000000?text=GREEN
 [ref-BLUE]: https://via.placeholder.com/15x15.png/0000ff/000000?text=BLUE
 [ref-YELLOW]: https://via.placeholder.com/15x15.png/ffff00/000000?text=YELLOW
