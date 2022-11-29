@@ -108,7 +108,7 @@ If you wonder how the piston forces are calculated and what laws and functions t
 
 ### Output signal chart
 All the piston modes can be seen in the chart below, where piston internal signals are situated.
-Sign ![img][ref-BLUE], sine-wave ![img][ref-RED], triangular ![img][ref-GREEN], trochoid ![img][ref-CYAN], power `N = 0.5` ![img][ref-MAGEN], exponential and logarithmic with default `N = 10` ![img][ref-YELLOW]
+Sign ![image][ref-BLUE], sine-wave ![image][ref-RED], triangular ![image][ref-GREEN], trochoid ![image][ref-CYAN], power `N = 0.5` ![image][ref-MAGEN], exponential and logarithmic with default `N = 10` ![image][ref-YELLOW]
 ![image][ref-modes]
 
 ### How does the power coefficient affects the output signal
