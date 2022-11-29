@@ -14,7 +14,7 @@ When you want to use the internal piston functionality, the first thing you must
 ```lua
 <entity_shaft>:setPistonSign(<key>, <angle_top>)
 ```
-Where `<entity_shaft>` is the entity reference to the engine crankshaft and `<key>` is the key that stores the piston information that can be either `string` ![image][ref-s] or a `number` ![image][ref-n]. The second argument `<angle_top>` represents ( `45` in the example: `Shaft:setPistonSign("Red", 45)` ) the [bearing amount][ref-bearing] which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point )
+Where `<entity_shaft>` is the entity reference to the engine crankshaft and `<key>` is the key that stores the piston information that can be either `string` ![img][ref-s] or a `number` ![img][ref-n]. The second argument `<angle_top>` represents ( `45` in the example: `Shaft:setPistonSign("Red", 45)` ) the [bearing amount][ref-bearing] which you've sampled using the method above ( by rotating the crankshaft so the piston goes to its farthest point )
 
 ### Sine wave timed piston `[2]` ![][ref-n]
 If you need to use a waveform function for your pistons, this will produce smoother rotation of your engine. The option calculates the [`math.sin()`][ref-sine] function internally so it might be slower:
@@ -104,30 +104,30 @@ setPistonTune(<trp_coef>)
 ```
 
 ### Calculation of the forces
-If you wonder how the piston forces are calculated and what laws and functions they use, you can take a look at [this demo][ref-demo] or see [this image][ref-g] ( I know [I suck at this][ref-d] :D ) where the `peaks` being `pushing` piston is defined as `+1`, the `pulling` piston with `-1` and the `valleys` being encoded with `0` in general. This is done so every piston initialization must rotate the crankshaft in the same direction and no force is being applied when the piston is in the top or bottom position. For the control functions, the maximum force is obtained at `+90` and `-90` degrees relative to the top marker origin.
+If you wonder how the piston forces are calculated and what laws and functions they use, you can take a look at [this demo][ref-demo] or see [this img][ref-g] ( I know [I suck at this][ref-d] :D ) where the `peaks` being `pushing` piston is defined as `+1`, the `pulling` piston with `-1` and the `valleys` being encoded with `0` in general. This is done so every piston initialization must rotate the crankshaft in the same direction and no force is being applied when the piston is in the top or bottom position. For the control functions, the maximum force is obtained at `+90` and `-90` degrees relative to the top marker origin.
 
 ### Output signal chart
 All the piston modes can be seen in the chart below, where piston internal signals are situated.
-Sign ![image][ref-BLUE], sine-wave ![image][ref-red], triangular ![image][ref-GREEN], trochoid ![image][ref-CYAN], power `N = 0.5` ![image][ref-MAGEN], exponential and logarithmic with default `N = 10` ![image][ref-YELLOW]
-![image][ref-modes]
+Sign ![img][ref-BLUE], sine-wave ![img][ref-red], triangular ![img][ref-GREEN], trochoid ![img][ref-CYAN], power `N = 0.5` ![img][ref-MAGEN], exponential and logarithmic with default `N = 10` ![img][ref-YELLOW]
+![img][ref-modes]
 
 ### How does the power coefficient affects the output signal
 This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [impulse][ref-impulse] timing. As the value goes up to its maximum amount of `500`, so more [impulse][ref-impulse] like the timing gets and as for numbers closer to `0`, so does [sign][ref-sign]. If the value becomes `0`, the output is [sign][ref-sign], if the value is `1` the output is [ramp][ref-ramp], so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
-![image][ref-coefpow]
+![img][ref-coefpow]
 
 ### How does the exponential coefficient affects the output signal
 This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [ramp][ref-ramp] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for numbers closer to `0`, so does [ramp][ref-ramp]. If the value becomes `0`, the output is [ramp][ref-ramp], so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
-![image][ref-coefexp]
+![img][ref-coefexp]
 
 ### How does the logarithmic coefficient affects the output signal
 This parameter is a positive number that controls how close the graph will be either to the [sign][ref-sign] or the [ramp][ref-ramp] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for numbers closer to `0`, so does [ramp][ref-ramp]. If the value becomes `0`, the output is [ramp][ref-ramp], so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
-![image][ref-coeflog]
+![img][ref-coeflog]
 
 ### How does the trapezoidal coefficient affects the output signal
 This parameter is a positive number greater or equal to `1` that controls how close the graph will be either to the [ramp][ref-ramp] or the [sign][ref-sign] timing. As the value goes up to its maximum amount of `500`, so more [sign][ref-sign] like the timing gets and as for numbers closer to `1`, so does [ramp][ref-ramp]. If the value is contained in the interval from `0` to `1` the output is [ramp][ref-ramp], so make sure you pick the value correctly or just use the predefined initializer if you do not bother doing that. The output function for different values of `N` ( def. `N = 10` ) is shown in the figure below:
-![image][ref-trapez]
+![img][ref-trapez]
 
-[ref-red]: https://via.placeholder.com/15x15.png/ff0000/000000?text=RED
+[ref-RED]: https://via.placeholder.com/15x15.png/ff0000/000000?text=RED
 [ref-GREEN]: https://via.placeholder.com/15x15.png/00ff00/000000?text=GREEN
 [ref-BLUE]: https://via.placeholder.com/15x15.png/0000ff/000000?text=BLUE
 [ref-YELLOW]: https://via.placeholder.com/15x15.png/ffff00/000000?text=YELLOW
